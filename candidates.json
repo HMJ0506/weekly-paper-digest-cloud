@@ -2,7 +2,7 @@
  "run_date": "2026-11-30",
  "window_start": "2026-11-22",
  "window_end": "2026-11-29",
- "generated_utc": "2026-11-30T01:53:52+00:00",
+ "generated_utc": "2026-11-30T03:21:35+00:00",
  "discovery_mode": "Crossref REST API (single path)",
  "journal_stats": [
   {
@@ -106,9 +106,9 @@
   {
    "journal": "Advanced Energy Materials",
    "date_field": "online",
-   "scanned": 34,
-   "fetched": 34,
-   "candidates": 13
+   "scanned": 36,
+   "fetched": 36,
+   "candidates": 14
   },
   {
    "journal": "ACS Energy Letters",
@@ -476,6 +476,20 @@
     "3-sei-interface"
    ],
    "cof_pba_flag": true
+  },
+  {
+   "doi": "10.1002/aenm.71891",
+   "title": "Carbon Corrosion in Electrochemical Energy Storage Systems: The Hidden Barrier to Long-Term Stability",
+   "journal": "Advanced Energy Materials",
+   "authors": "Lijing Wang et al.",
+   "date": "2026-11-29",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/aenm.71891",
+   "abstract": "ABSTRACT Carbon corrosion represents a pervasive yet mechanistically fragmented degradation pathway in electrochemical energy-storage devices, with its initiation and evolution strongly dependent on system-specific electrochemical environments. Herein, a unified thermodynamic-kinetic framework is established to connect the energetic accessibility and kinetic barriers governing carbon corrosion across aqueous, organic, and conversion-type electrochemical systems. Within this framework, carbon corrosion evolves through metastable protection, spatial symmetry breaking, and autocatalytic degradation, governed by coupled electronic-structure evolution, interfacial kinetics, and transport feedback. Despite distinct electrolyte chemistries and operating conditions, convergent degradation signatures emerge, including sp 2 disordering, pore collapse, and conductive-network fragmentation. A multimodal diagnostic framework integrating electrochemical, chemical, structural, and transport observables enables robust differentiation of carbon corrosion from competing degradation pathways. Building on this mechanistic understanding, stage-resolved mitigation strategies encompassing electronic regulation, interfacial engineering, and electrolyte design provide a unified route to suppress corrosion across its thermodynamic-kinetic cascade. This analysis establishes a predictive foundation for the rational design of durable carbon-based electrodes.",
+   "abstract_source": "crossref",
+   "topics": [
+    "3-sei-interface"
+   ]
   },
   {
    "doi": "10.1021/acsenergylett.6c02869",
