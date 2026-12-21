@@ -2,7 +2,7 @@
  "run_date": "2026-12-21",
  "window_start": "2026-12-13",
  "window_end": "2026-12-20",
- "generated_utc": "2026-12-20T23:23:15+00:00",
+ "generated_utc": "2026-12-21T01:12:56+00:00",
  "discovery_mode": "Crossref REST API (single path)",
  "journal_stats": [
   {
@@ -174,7 +174,7 @@
    "date": "2026-12-17",
    "date_kind": "published-online (Crossref)",
    "url": "https://doi.org/10.1038/s41467-026-79955-y",
-   "abstract": "Aqueous zinc metal batteries are promising for next-generation energy storage but suffer from transition-metal dissolution and irreversible phase transitions in positive electrodes, plus parasitic reactions and dendrite growth at negative electrodes. Here, we introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system. The nanoscale size and good hydrophilicity of silica increase electrolyte viscosity, ensuring long-term colloidal stability over years. Despite high viscosity, Zn-ion transport does not slow but instead increases via electroosmotic flow and continuous silica-based pathways. Sorbitol mitigates irreversible and uneven silica adsorption on negative electrodes, promoting uniform Zn deposition. Consequently, pouch cells retain 82.3% of their initial capacity after 30 days of storage, and 104.9 % after 130 cycles at 5 mA cm^-2 and 60 ^oC. These results, achieved using industrial nonwoven separators, highlight the potential of colloidal electrolytes. Colloidal electrolytes are developed for aqueous zinc metal batteries but suffer from suspension instability and irreversible adsorption on electrodes. Here, the authors introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system.",
+   "abstract": "Colloidal electrolytes are developed for aqueous zinc metal batteries but suffer from suspension instability and irreversible adsorption on electrodes. Here, the authors introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system. Aqueous zinc metal batteries are promising for next-generation energy storage but suffer from transition-metal dissolution and irreversible phase transitions in positive electrodes, plus parasitic reactions and dendrite growth at negative electrodes. Here, we introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system. The nanoscale size and good hydrophilicity of silica increase electrolyte viscosity, ensuring long-term colloidal stability over years. Despite high viscosity, Zn-ion transport does not slow but instead increases via electroosmotic flow and continuous silica-based pathways. Sorbitol mitigates irreversible and uneven silica adsorption on negative electrodes, promoting uniform Zn deposition. Consequently, pouch cells retain 82.3% of their initial capacity after 30 days of storage, and 104.9 % after 130 cycles at 5 mA cm^-2 and 60 ^oC. These results, achieved using industrial nonwoven separators, highlight the potential of colloidal electrolytes.",
    "abstract_source": "springer nature meta api",
    "topics": [
     "1-metal-anode"
