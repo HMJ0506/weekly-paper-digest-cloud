@@ -1,16 +1,16 @@
 {
- "run_date": "2026-12-21",
- "window_start": "2026-12-13",
- "window_end": "2026-12-20",
- "generated_utc": "2026-12-21T01:12:56+00:00",
+ "run_date": "2026-12-28",
+ "window_start": "2026-12-20",
+ "window_end": "2026-12-27",
+ "generated_utc": "2026-12-27T23:45:05+00:00",
  "discovery_mode": "Crossref REST API (single path)",
  "journal_stats": [
   {
    "journal": "Nature",
    "date_field": "online",
-   "scanned": 99,
-   "fetched": 99,
-   "candidates": 1
+   "scanned": 15,
+   "fetched": 15,
+   "candidates": 0
   },
   {
    "journal": "Nature Energy",
@@ -22,9 +22,9 @@
   {
    "journal": "Nature Materials",
    "date_field": "online",
-   "scanned": 12,
-   "fetched": 12,
-   "candidates": 0
+   "scanned": 3,
+   "fetched": 3,
+   "candidates": 1
   },
   {
    "journal": "Nature Chemistry",
@@ -36,9 +36,9 @@
   {
    "journal": "Nature Communications",
    "date_field": "online",
-   "scanned": 384,
-   "fetched": 384,
-   "candidates": 5
+   "scanned": 142,
+   "fetched": 142,
+   "candidates": 2
   },
   {
    "journal": "Nature Reviews Materials",
@@ -50,585 +50,521 @@
   {
    "journal": "Nature Nanotechnology",
    "date_field": "online",
-   "scanned": 12,
-   "fetched": 12,
+   "scanned": 1,
+   "fetched": 1,
    "candidates": 0
   },
   {
    "journal": "Nature Synthesis",
    "date_field": "online",
-   "scanned": 2,
-   "fetched": 2,
+   "scanned": 1,
+   "fetched": 1,
    "candidates": 0
   },
   {
    "journal": "Science",
    "date_field": "created",
-   "scanned": 47,
-   "fetched": 47,
+   "scanned": 37,
+   "fetched": 37,
    "candidates": 0
   },
   {
    "journal": "Joule",
    "date_field": "created",
-   "scanned": 8,
-   "fetched": 8,
+   "scanned": 0,
+   "fetched": 0,
    "candidates": 0
   },
   {
    "journal": "Energy & Environmental Science",
    "date_field": "created",
-   "scanned": 18,
-   "fetched": 18,
-   "candidates": 3
+   "scanned": 10,
+   "fetched": 10,
+   "candidates": 1
   },
   {
    "journal": "JACS",
    "date_field": "online",
-   "scanned": 102,
-   "fetched": 102,
-   "candidates": 5
+   "scanned": 97,
+   "fetched": 97,
+   "candidates": 6
   },
   {
    "journal": "Chemical Society Reviews",
    "date_field": "created",
-   "scanned": 14,
-   "fetched": 14,
+   "scanned": 7,
+   "fetched": 7,
    "candidates": 0
   },
   {
    "journal": "Advanced Materials",
    "date_field": "online",
-   "scanned": 96,
-   "fetched": 96,
-   "candidates": 11
+   "scanned": 74,
+   "fetched": 74,
+   "candidates": 9
   },
   {
    "journal": "Advanced Energy Materials",
    "date_field": "online",
-   "scanned": 39,
-   "fetched": 39,
+   "scanned": 22,
+   "fetched": 22,
    "candidates": 7
   },
   {
    "journal": "ACS Energy Letters",
    "date_field": "online",
-   "scanned": 15,
-   "fetched": 15,
+   "scanned": 8,
+   "fetched": 8,
    "candidates": 3
   }
  ],
  "unreachable": [],
  "truncated_journals": [],
- "cof_pba_flagged": [],
- "no_abstract_dois": [],
- "enrich_failures": [],
+ "cof_pba_flagged": [
+  "10.1002/adma.76250"
+ ],
+ "no_abstract_dois": [
+  "10.1038/s41563-026-02814-0",
+  "10.1038/s41467-026-81318-6",
+  "10.1038/s41467-026-80020-x"
+ ],
+ "enrich_failures": [
+  {
+   "doi": "10.1038/s41563-026-02814-0",
+   "journal": "Nature Materials",
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+  },
+  {
+   "doi": "10.1038/s41467-026-81318-6",
+   "journal": "Nature Communications",
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+  },
+  {
+   "doi": "10.1038/s41467-026-80020-x",
+   "journal": "Nature Communications",
+   "error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+  }
+ ],
  "candidates": [
   {
-   "doi": "10.1038/s41586-026-11418-2",
-   "title": "Cohesion establishment by CTCF and MCM3",
-   "journal": "Nature",
-   "authors": "Roel Oldenkamp et al.",
-   "date": "2026-12-16",
+   "doi": "10.1038/s41563-026-02814-0",
+   "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
+   "journal": "Nature Materials",
+   "authors": "Zeyi Wang et al.",
+   "date": "2026-12-21",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1038/s41586-026-11418-2",
-   "abstract": "Abstract Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability 1-3 . Here we show that CTCF, an architectural protein that controls looping cohesin, has a role in the establishment of sister chromatid cohesion. CTCF shares this non-canonical activity with the replicative helicase subunit MCM3. A crystal structure shows that MCM3 uses a similar YxF motif as CTCF to bind a conserved surface formed by the SA2 and SCC1 subunits of cohesin. Both proteins deploy their YxF motifs to promote cohesion establishment by competitively inhibiting the release factor WAPL. CTCF hereby ensures the alignment of ‘sister topologically associating domains’ along chromosome arms. MCM3 controls close-range sister alignment and protects cohesion at challenged replication forks. Both factors thus enable cohesin to keep identical sister sequences in proximity, with implications for high-fidelity DNA repair. CTCF and MCM3 act in distinct cohesion establishment pathways and differentially control genome topology. CTCF and MCM3 therefore act as critical determinants that instruct cohesin to exert its vital roles in genome biology.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1038/s41467-026-80963-1",
-   "title": "Impact-adaptive phase-transition electrolyte enabling improved safety in liquid electrolyte-based batteries",
-   "journal": "Nature Communications",
-   "authors": "Bing Liu et al.",
-   "date": "2026-12-13",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1038/s41467-026-80963-1",
-   "abstract": "Abstract The global shipments of liquid-state electrolytes have continued to increase and exhibit an accelerating growth rate. Therefore, it is essential and crucial to develop alternative safe electrolytes that can be compatible with the existing liquid-state electrolyte production lines. Here we show a phase-transition electrolyte which dynamically adapts its mechanical properties under impact. The impact tests demonstrate that the proposed electrolyte exhibits the lowest voltage drop and minimal temperature rise compared with liquid and solid-state electrolytes at an initial bullet velocity of 252.72 km/h. Owing to its reversible properties, the pouch cell maintains stable operation upon impact and displays nearly no capacity decline, whereas the cell with a liquid-state electrolyte fails and loses its capacity completely. Furthermore, the proposed electrolyte presents negligible degradation in capacity and coulombic efficiency relative to a conventional liquid-state electrolyte, and sustains over 5000 cycles at 5 C with 100% depth of charge and discharge. This design, potentially compatible with existing liquid-state electrolyte manufacturing lines, offers a practical, scalable route to solid-state-level safety for liquid-based batteries.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode"
-   ]
-  },
-  {
-   "doi": "10.1038/s41467-026-81122-2",
-   "title": "Spontaneous redox-driven lithium extraction from low-quality brines",
-   "journal": "Nature Communications",
-   "authors": "Wenjia Qu et al.",
-   "date": "2026-12-16",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1038/s41467-026-81122-2",
-   "abstract": "Abstract The surging demand for lithium (Li), driven by the global transition to electric vehicles and renewable energy storage, necessitates unlocking low-quality brines such as seawater. These vast reservoirs remain impractical for Li extraction due to the dual challenges of ultra-low Li concentration and overwhelming background ions. Here, we introduce a spontaneous redox-driven system (SRDS) that achieves self-powered and highly selective Li capture. The SRDS operates by coupling the spontaneous electrochemical oxidation of a tailored sacrificial anode to the selective insertion of Li + into a FePO 4 cathode, eliminating the need for external electrical input. Crucially, the anode material not only dictates the thermodynamic selectivity of cation insertion but also triggers the in situ formation of a functional interphase that kinetically blocks the co-insertion of background cations. Leveraging the proposed SRDS, two complementary reactors are designed, including a fixed configuration for high-throughput processing achieving overall 90.6% Li + extraction ratio, and a floating configuration for geographically distributed resources achieves a high Li + /Na + separation factor of 2283 at an ultra-low Li + /Na + ratio (10 -3 ), surpassing state-of-the-art electrochemical methods. This work establishes a scalable, self-powered platform that fundamentally broadens the accessible Li resource base, paving the way for the sustainable exploitation of ubiquitous low-quality brines.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1038/s41467-026-79955-y",
-   "title": "Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries",
-   "journal": "Nature Communications",
-   "authors": "Nan Chen et al.",
-   "date": "2026-12-17",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1038/s41467-026-79955-y",
-   "abstract": "Colloidal electrolytes are developed for aqueous zinc metal batteries but suffer from suspension instability and irreversible adsorption on electrodes. Here, the authors introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system. Aqueous zinc metal batteries are promising for next-generation energy storage but suffer from transition-metal dissolution and irreversible phase transitions in positive electrodes, plus parasitic reactions and dendrite growth at negative electrodes. Here, we introduce polyols into colloidal electrolytes to address these issues, using sorbitol and fumed silica as a model system. The nanoscale size and good hydrophilicity of silica increase electrolyte viscosity, ensuring long-term colloidal stability over years. Despite high viscosity, Zn-ion transport does not slow but instead increases via electroosmotic flow and continuous silica-based pathways. Sorbitol mitigates irreversible and uneven silica adsorption on negative electrodes, promoting uniform Zn deposition. Consequently, pouch cells retain 82.3% of their initial capacity after 30 days of storage, and 104.9 % after 130 cycles at 5 mA cm^-2 and 60 ^oC. These results, achieved using industrial nonwoven separators, highlight the potential of colloidal electrolytes.",
-   "abstract_source": "springer nature meta api",
+   "url": "https://doi.org/10.1038/s41563-026-02814-0",
+   "abstract": "",
+   "abstract_source": "",
    "topics": [
     "1-metal-anode"
    ],
-   "online_date_verified": "2026-12-17"
+   "enrich_error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
-   "doi": "10.1038/s41467-026-81124-0",
-   "title": "Decoupling ionic transfer kinetics via undercoordinated constraints for energy-efficient and high-quality zinc electrowinning",
+   "doi": "10.1038/s41467-026-81318-6",
+   "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
    "journal": "Nature Communications",
-   "authors": "Hao Cheng et al.",
-   "date": "2026-12-17",
+   "authors": "Tao Feng et al.",
+   "date": "2026-12-21",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1038/s41467-026-81124-0",
-   "abstract": "Abstract Zinc electrowinning (ZE), a carbon-intensive process, suffers from high energy consumption due to the parasitic hydrogen evolution reaction (HER). Conventional adsorption-based additives fail to simultaneously deliver high current efficiency (CE) and low cell voltage, sustaining energy inefficiency. To address this limitation, we propose an electrolyte engineering through undercoordinated topology constraint (UTC) to decouple Zn 2+ and proton transfer kinetics. Unlike conventional weak-coordination approaches that globally alter solvation environments, UTC preserves the parent electrolyte topology while subtly relaxing Zn 2+ coordination constraints and perturbing long-range hydrogen bond (HB) connectivity. This inherited topological regulation selectively enhances the translational freedom ( f trans ) of Zn 2+ while restricting proton transport. The resulting kinetics decoupling facilitates zinc deposition and suppresses HER, thereby elevating CE and saving energy. Implemented with acetonitrile (ACN) as a model molecule, the decoupled ion transport homogenizes the interfacial ion and field distribution and directs the growth of corrosion-resistant (101)-faceted deposits. And the ACN-induced UTC enables ZE to achieve 94.3% CE with an energy demand of 2531.4 kWh t -1 at 500 A m -2 (40 °C), a factor of only 1.55 above the theoretical minimum. UTC retains its effectiveness under extreme F - contamination (1 g L -1 ), simultaneously boosting CE by 11.96% and slashing energy consumption by 12.87% at 700 A m -2 . This work establishes electrolyte topology engineering as a mechanistic strategy for regulating metal-ion and proton transport, enabling energy-efficient ZE through selective kinetic decoupling.",
-   "abstract_source": "crossref",
+   "url": "https://doi.org/10.1038/s41467-026-81318-6",
+   "abstract": "",
+   "abstract_source": "",
    "topics": [
     "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1038/s41467-026-81238-5",
-   "title": "Synergistic electrolyte-negative electrode co-design for dendrite-free all-solid-state lithium metal batteries under low stack pressure",
-   "journal": "Nature Communications",
-   "authors": "Chaochao Wei et al.",
-   "date": "2026-12-19",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1038/s41467-026-81238-5",
-   "abstract": "Sulfide-based all-solid-state lithium metal batteries offer high energy density and intrinsic safety, yet their practical deployment remains hindered by lithium dendrite growth associated with the negative electrode and grain boundaries. Here we present a synergistic electrolyte-negative-electrode co-design strategy to mitigate dendrite growth. In this strategy, the surfaces of Li_5.5PS_4.5Cl_1.5 sulfide electrolyte particles are coated with a thin iodine layer. As a sacrificial agent, iodine reacts with nascent lithium dendrites within the electrolyte separator, limiting their propagation along grain boundaries. In parallel, a lithium metal negative electrode containing small amounts of iodine and indium provides pathways for lithium transport, mitigating vacancy-driven interfacial instability and supporting uniform lithium deposition. The co-design also forms a lithium-iodide-rich solid-electrolyte interphase that stabilizes the electrolyte-electrode interface. The resulting all-solid-state batteries deliver 2500 cycles at 2 C with 70.1% capacity retention under a low stack pressure of 2.5 MPa. These results show that electrolyte-negative-electrode co-design can mitigate lithium dendrite growth associated with both grain boundaries and the negative electrode, supporting stable cycling under low stack pressure. Solid-state lithium-metal batteries can fail as lithium dendrites grow within the electrolyte and at interfaces. In this work, iodine-coated electrolyte particles are combined with an iodine-indium-modified lithium electrode to suppress dendrite growth, enabling stable cycling under low pressure.",
-   "abstract_source": "springer nature meta api",
-   "topics": [
-    "1-metal-anode"
    ],
-   "online_date_verified": "2026-12-19"
+   "enrich_error": "HTTPError: HTTP Error 503: Backend is unhealthy"
   },
   {
-   "doi": "10.1039/d6ee07597e",
-   "title": "Coordination reconstruction-driven spatial rearrangement of Li + enables long-life high-voltage PVDF-based solid-state lithium metal batteries",
+   "doi": "10.1038/s41467-026-80020-x",
+   "title": "Bridging electrolyte and solid electrolyte interphase design principles to enhance lithium-mediated electrochemical ammonia synthesis",
+   "journal": "Nature Communications",
+   "authors": "Haldrian Iriawan et al.",
+   "date": "2026-12-21",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1038/s41467-026-80020-x",
+   "abstract": "",
+   "abstract_source": "",
+   "topics": [
+    "3-sei-interface"
+   ],
+   "enrich_error": "HTTPError: HTTP Error 503: Backend is unhealthy"
+  },
+  {
+   "doi": "10.1039/d6ee06799a",
+   "title": "Asymmetric Electrolyte Design for Lithium Metal Batteries: From Molecular/Ionic Asymmetry to Topological Asymmetry",
    "journal": "Energy & Environmental Science",
-   "authors": "Yuchen Wang et al.",
-   "date": "2026-12-14",
+   "authors": "Qi Zhang et al.",
+   "date": "2026-12-23",
    "date_kind": "Crossref registration date (~online)",
-   "url": "https://doi.org/10.1039/d6ee07597e",
-   "abstract": "A coordination reconstruction strategy enriches aggregates and brings Li + sites closer for fast transport in PVDF electrolytes. Li symmetric cells cycle stably for nearly 9000 h, while Li/NCM811 cells retain 93.2% capacity after 1200 cycles at 1C.",
+   "url": "https://doi.org/10.1039/d6ee06799a",
+   "abstract": "Lithium metal batteries (LMBs) leveraging the ultrahigh theoretical specific capacity and lowest redox potential of lithium metal anodes, are critical for breaking through the energy density ceiling of conventional lithium-ion...",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1021/jacs.6c17796",
+   "title": "Engineering Reaction-Derived Cathode Interphases for Thermally Resilient Sodium-Sulfur Batteries",
+   "journal": "JACS",
+   "authors": "Tianxing Lai et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1021/jacs.6c17796",
+   "abstract": "Abstract The cathode-electrolyte interphase (CEI) is critical for reducing parasitic side reactions in advanced battery systems. However, constructing a robust CEI under elevated thermal stress remains a formidable challenge. This is particularly acute in sodium-sulfur batteries due to severe temperature-accelerated polysulfide dissolution. Here, we harness the inherent reactivity of polysulfides with electrophilic electrolyte molecules to generate in situ a thermally stable CEI. We reveal that the molecular structure of these additives dictates both the reaction kinetics and pathways, which in turn govern the structural and thermal stability of the resulting interphase. Through a kinetically slower, but multipathway, reaction incorporating both nucleophilic ring-opening and radical-driven double-bond polymerization, our engineered electrolyte generates a thin and organic-dominated CEI layer. This polymeric network provides exceptional spatial confinement of polysulfides without sacrificing facile Na+ transport kinetics. As a result, the reaction-driven interphase surpasses traditional inorganic-rich passivation, enabling highly reversible, long-term cycling at temperatures up to 60 °C and effectively mitigating self-discharge during extensive calendar aging at 45 °C. Integrating machine-learning-guided molecular design with macroscopic battery performance, this work provides a transformative blueprint for stabilizing thermally resilient conversion-type batteries.",
+   "abstract_source": "crossref",
+   "topics": [
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1021/jacs.6c17573",
+   "title": "Potential-Responsive Electric Double Layers through Coupled Ion Transport and Interfacial Organization in Lithium-Metal Batteries",
+   "journal": "JACS",
+   "authors": "Yifeng An et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1021/jacs.6c17573",
+   "abstract": "Abstract The pursuit of high-energy-density batteries requires coupling lithium metal with high-voltage positive electrodes, yet their strongly reducing and oxidizing interfaces impose conflicting requirements on electrolyte chemistry. In conventional carbonate electrolytes, passive ion redistribution during electrode polarization can leave the electric double layer (EDL) dominated by solvent and progressively depleted of interphase-forming anions, thereby favoring unstable solvent-derived interphases. Here, we use the multivalent Lewis-acidic In3+ as a multiscale EDL regulator to convert this passive response into a potential-responsive, multiscale anionic interfacial reconstruction. Preferential interfacial accumulation of the multiscale EDL regulator promotes functional-anion organization within the compact region, whereas In3+-induced partial ring-opening polymerization of propylene carbonate restricts long-range free-anion migration while preserving Li+-coupled transport through the diffuse region. The coordinated regulation of compact-region adsorption and diffuse-region transport establishes an EDL that reversibly reconstructs with electrode polarization while sustaining anionic availability near the reaction interface. The resulting EDL chemistry forms an inorganic-rich solid-electrolyte interphase on the lithium metal electrode. Consequently, the Coulombic efficiency of lithium plating/stripping increases from 76.4% to 99.1%, while 4.2 Ah Li||NCM92 pouch cells deliver an energy density of 511.5 Wh kg-1. This work establishes the coupling of potential-responsive compact-region adsorption and diffuse-region ion transport as an EDL-design principle for high-energy lithium-metal batteries.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1021/jacs.6c24694",
+   "title": "Dynamic Janus Network Stabilizes Electrode/Electrolyte Interfaces for Highly Durable Aqueous Zinc-Ion Batteries",
+   "journal": "JACS",
+   "authors": "Zimin Yang et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1021/jacs.6c24694",
+   "abstract": "Abstract Rechargeable aqueous zinc-ion batteries are considered one of the most promising candidates for large-scale energy storage applications due to their high safety, cost-effectiveness, and environmental friendliness. Whereas zinc anodes in half-cells routinely demonstrate cyclic stability exceeding 4,000 h, full cells rarely reach 1,000 h due to interfacial instability arising from byproduct accumulation and irreversible cathode dissolution. Here, an amphiphilic zwitterion-based dynamic Janus network is introduced via molecular self-assembly of n-dodecylphosphocholine (DPC) to simultaneously stabilize both electrodes and thus enhance overall battery performance. The Janus network features two “faces” (surfaces)-a hydrophobic face that repels water to inhibit byproduct formation, and a hydrophilic zwitterionic face that adsorbs on both electrodes to enrich Zn2+ and trifluoromethanesulfonate anions-thereby establishing Zn2+ migration channels for reversible charge/discharge. Notably, the dynamic network layer spontaneously strips passivating byproducts and reactivates isolated “dead” zinc on the anode, delivering a recovered Coulombic efficiency exceeding 100%. This enables Zn||VO2 full cells to achieve a record-breaking cyclability over 7,000 h (∼10 months) with almost 100% capacity retention. The practicality is further validated by 6 Ah-level pouch cells, demonstrating that dynamic interface design is key to resolving electrode performance mismatches, paving the way toward large-scale aqueous zinc-ion battery applications.",
    "abstract_source": "crossref",
    "topics": [
     "1-metal-anode"
    ]
   },
   {
-   "doi": "10.1039/d6ee05706c",
-   "title": "Coordinating Solvation-to-Deposition Kinetics through Molecular Asymmetry and Interphase Engineering for Lithium-Metal Pouch Cells at -40°C",
-   "journal": "Energy & Environmental Science",
-   "authors": "Xiao Zhang et al.",
-   "date": "2026-12-15",
-   "date_kind": "Crossref registration date (~online)",
-   "url": "https://doi.org/10.1039/d6ee05706c",
-   "abstract": "High specific energy, high-rate capability, and reliable operation at -40°C are critical requirements for next-generation unmanned aerial vehicles. However, sluggish Li+ transport, desolvation, and interfacial kinetics under extreme cold severely...",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1039/d6ee08371d",
-   "title": "Solvation-to-Interface Observables for Sodium Metal Reversibility",
-   "journal": "Energy & Environmental Science",
-   "authors": "Srija Ghosh et al.",
-   "date": "2026-12-15",
-   "date_kind": "Crossref registration date (~online)",
-   "url": "https://doi.org/10.1039/d6ee08371d",
-   "abstract": "Anode-free sodium (Na) metal batteries offer a pathway to high-energy-density storage by eliminating excess Na from the cell architecture. Although ether-based electrolytes are widely reported to outperform carbonate systems, the...",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "2-anode-free"
-   ]
-  },
-  {
-   "doi": "10.1021/jacs.6c16673",
-   "title": "Noninnocent Ligands in the Li+ Solvation Shell: Ligand Exchange Governs Interfacial Chemistry in Lithium Metal Batteries",
+   "doi": "10.1021/jacs.6c24513",
+   "title": "Combinatorial Discovery of Pt-Based Multielement Alloy Catalysts for Chemoselective Hydrogenation",
    "journal": "JACS",
-   "authors": "Seon Yeong Cho et al.",
-   "date": "2026-12-13",
+   "authors": "Byeong Su Gu et al.",
+   "date": "2026-12-23",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/jacs.6c16673",
-   "abstract": "Abstract The solid-electrolyte interphase (SEI) in lithium (Li) metal batteries is closely tied to the Li+ solvation shell, yet solvation structures are commonly treated as static ensembles, and diluents in localized high-concentration electrolytes (LHCEs) are assumed to be noncoordinating additives that remain outside the Li+ solvation shell. Here, we report an electrolyte in which neither assumption holds. In a fluorinated ether electrolyte, bis(2,2,2-trifluoroethyl) ether (BTFE), an archetypal diluent, enters the Li+ primary solvation shell as a weakly bound and rapidly exchanging ligand, likely serving as a structurally noninnocent coordination. This coordination strengthens Li+-FSI- pairing while keeping the shell labile: ion aggregates continuously assemble and dissociate instead of forming stagnant networks, unlike the segregated, long-lived aggregates of a diluent-based LHCE. First-principles-parametrized polarizable molecular dynamics simulations, benchmarked against species-resolved transport measurements and extended to electrified interfaces under applied bias, show that this labile, anion-enriched environment persists inside the electric double layer and sustains FSI- delivery to the electrode. Extensive anion reduction follows on Li metal, generating thin and dense interphases on both the Li anode and the LiNi0.8Co0.1Mn0.1O2 cathode, suppressing inactive Li and enabling stable cycling in pouch cells (97.86% capacity retention over 100 cycles). Ligand lability therefore emerges, alongside solvation structure, as a determinant of interphase chemistry and as a practical criterion for cosolvent selection.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1021/jacs.6c22249",
-   "title": "An Interpretable Framework Unlocking High-Energy-Density Aqueous Zinc Metal Batteries",
-   "journal": "JACS",
-   "authors": "Rui Yao et al.",
-   "date": "2026-12-15",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/jacs.6c22249",
-   "abstract": "Abstract Electrolyte design remains one of the central challenges in electrochemistry because molecular structure, ion solvation, and interfacial reactivity are intricately coupled. In aqueous zinc metal batteries, despite extensive efforts devoted to electrolyte engineering, a predictive understanding of how ligand chemistry governs Zn2+ solvation and electrochemical behavior has long been elusive. Here we establish a chemically interpretable framework that quantitatively links molecular descriptors with Zn2+ coordination chemistry. Through analyzing more than 100 chemically diverse ligands, we reveal that Zn2+ solvation is difficult to adequately describe by a single molecular parameter, but instead emerges from the cooperative interplay among donor strength, intermolecular cohesion, hydrogen-bonding interactions, and thermodynamic stability. Guided by this framework, a representative ligand, DMPU, is identified and experimentally validated. Spectroscopic characterization and theoretical calculations reveal that DMPU reconstructs the Zn2+ solvation environment through competitive coordination, suppressing parasitic reactions and promoting reversible zinc deposition. As a result, the optimized electrolyte enables stable cycling under practically relevant cell configurations with a superior gravimetric energy density of 89.1 Wh kg-1 (based on the mass of both cathode and anode active materials). More broadly, this work establishes a descriptor-solvation-performance relationship for aqueous electrolytes and provides a general strategy for uncovering coordination principles in complex electrochemical systems.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1021/jacs.6c17236",
-   "title": "Intramolecular-Synergy-Enabled Surface Coordination and Anion Recruitment Stabilize High-Voltage LiCoO2 Lithium-Ion Batteries",
-   "journal": "JACS",
-   "authors": "Xiuqing Zhang et al.",
-   "date": "2026-12-16",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/jacs.6c17236",
-   "abstract": "Abstract High-voltage lithium cobalt oxide (LCO) holds great promise for achieving high-energy-density lithium-ion batteries (LIBs). However, it is hindered by issues such as unstable phase transitions, cobalt (Co) dissolution, lattice oxygen loss, and electrolyte oxidation. Herein, a class of additives incorporating boron and cyano groups within one molecule is proposed to improve stability of electrolytes and LCO synergistically, among which boric acid tris(2-cyanoethyl) ester (BATCE) showcases the most promising performance. The cyano groups can coordinate with Co in the LCO cathode, suppressing Co dissolution and oxygen loss. Meanwhile, boron moieties can thus attain laterally uniform alignment within the interphase and bind PF6-, thereby forming a homogeneous anion-derived cathode electrolyte interphase that protects the electrolyte from oxidation. This is confirmed by atomic force microscopy-based infrared spectroscopy (AFM-IR) and a series of other characterizations. Consequently, the intramolecular boron-cyano synergy of BATCE simultaneously suppresses solvent decomposition and enhances the structural stability of LCO under high voltages. The Ah-level 4.5 V LCO pouch cells incorporating the BATCE additive can be cycled over 2000 times at 25 °C and more than 500 times at 45 °C. The work highlights an additive design strategy, aiming to promote the high-voltage performance of transition metal oxide batteries.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1021/jacs.6c14639",
-   "title": "Using Outer-Sphere Interactions to Control Actinide Redox Reactivity in Molten Salts: Pu vs U and Th",
-   "journal": "JACS",
-   "authors": "Travis Marshall-Roth et al.",
-   "date": "2026-12-17",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/jacs.6c14639",
-   "abstract": "Abstract Predicting how intermolecular interactions affect reactivity is challenging. We addressed this challenge by quantifying how alkali metal cations (M1+) in the actinide outer-coordination sphere influenced AnIV + e1- AnIII (AnIV/III) and Ann+ + ne1- → An0 (An0metal) redox reactions using high-temperature electrochemistry, molten salts, and X-ray absorption spectroscopy. Both Ann+ (Pu, U, Th) and M1+ (M = Cs, K, Na, Li) identities impacted these reactions. Open-circuit potential decay rates showed that M1+ influenced PuIV reduction to PuIII: slowest for Cs1+ (64 mV/min) and fastest for Li1+ (125 mV/min). These data suggested that more polarizing M1+ stabilized lower-oxidation-state Ann+. The impact of M1+ was further demonstrated in two ways. First, despite the instability of PuIV in molten salts, complete PuIV/III redox waves were recorded for the first time. This observation was achieved by using weakly polarizing M1+ and by lowering the reaction temperature to the molten salt’s melting point (nominally solidified yet still conductive). Second, strongly polarizing M1+ facilitated An0metal formation. Changing M1+ from Cs1+ to Li1+ shifted the Pu0metal deposition potential by +680 mV. Uranium and thorium behaved similarly, although the U0metal (+300 mV) and Th0metal (+380 mV) shifts were approximately half that of Pu0metal. A model based on Coulomb’s law correlated these changes with electrostatic interactions between Ann+, Cl1-, and M1+. Overall, this study documented the impact of M1+ on Ann+ redox reactivity, demonstrated that outer-sphere interactions varied with Ann+ identity, and outlined how outer-sphere interactions can be used to control Ann+ redox chemistry in a predictable manner.",
+   "url": "https://doi.org/10.1021/jacs.6c24513",
+   "abstract": "Abstract Compositionally complex alloy nanomaterials offer extensive opportunities for tuning catalytic activity and selectivity, but identifying optimal compositions is complicated by concurrent variations in morphology, crystallinity, and phase structure. Here, we establish a nanoconfined combinatorial platform that enables compositional diversification while preserving nanoscale morphology. Transient surface amorphization of silica-confined, 1.5 nm-thin two-dimensional Pt nanodendrites (2D-PtNDs) facilitates sequential incorporation of Fe, Ru, Pd, Ag, Ir, and Au, generating a 64-member Pt-based multielement alloy library through selective inclusion or omission of individual metals. The resulting dispersible and recoverable catalysts are synthesized and screened in parallel by using a 96-vial high-pressure workflow. Screening across four hydrogenation reactions reveals distinct composition-dependent activity profiles with catalytic performance governed by elemental combinations rather than compositional complexity alone. Lead catalysts exhibit chemoselective nitroarene hydrogenation, including transformations of multifunctional and pharmaceutically relevant substrates. Reproducibility across independently prepared libraries and validation under batch conditions established the reliability of the screening results. This structurally conserved platform enables the systematic exploration of multielement catalyst compositions and extends high-throughput discovery to liquid-phase organic hydrogenation.",
    "abstract_source": "crossref",
    "topics": [
     "1-metal-anode"
    ]
   },
   {
-   "doi": "10.1021/jacs.6c18366",
-   "title": "Chromate-Anchored Cr-Doped RuO2 with Boosted Oxygen Evolution Reaction Performance by Proton-Charge Transfer Promotion",
+   "doi": "10.1021/jacs.6c13022",
+   "title": "An Oxide Solid Electrolyte with Exposed Li-Rich Active Surfaces and a Low Elastic Modulus",
    "journal": "JACS",
-   "authors": "Susu Zhao et al.",
-   "date": "2026-12-18",
+   "authors": "Junchao Chen et al.",
+   "date": "2026-12-24",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/jacs.6c18366",
-   "abstract": "Abstract Acidic oxygen evolution reaction (OER) is a prototypical proton-coupled electron-transfer (PCET) process, in which interfacial proton transfer can become kinetically demanding relative to rapid electronic charge transport. The resulting sluggish proton transport might induce local proton accumulation, thereby aggravating active site overoxidation and electrode fading. Herein, we demonstrate that the chemical form of the Cr precursor, rather than Cr doping alone, critically determines the interfacial chemistry of Cr-modified RuO2. Mononuclear chromate affords CrO4-CRO with lattice-doped Cr and surface-anchored chromate motifs, delivering markedly higher OER performance than catalysts synthesized from other Cr precursors. Local-pH measurements show that CrO4-CRO mitigates interfacial proton accumulation despite delivering a substantially higher OER current density. Operando spectroscopy reveals a potential-dependent increase in two-coordinated hydrogen-bonding (2-HB) water, indicating a reconstructed hydrogen-bond network favorable for proton transfer, consistent with isotope-kinetic analysis. Theoretical calculations further reveal pronounced Ru-O-Cr interfacial polarization and an upshift of the Ru d-band center, lowering the free-energy requirement of the potential-determining step (PDS, *O to *OOH) from 1.89 to 1.82 eV. These results support a bifunctional chromate motif in which the high-valent Cr center promotes interfacial H2O polarization and O-H activation, while the terminal oxygen accommodates and relays protons through a reorganized hydrogen-bond network. Consequently, CrO4-CRO requires only 184 mV to reach 10 mA cm-2 and operates for 1000 h with a decay rate of 11.1 μV h-1 in acidic media. A PEM electrolyzer further sustains 500 mA cm-2 for 625 h, highlighting precursor-directed chromate anchoring as an effective strategy to couple electronic regulation with interfacial proton management.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76113",
-   "title": "Promoting Solid-Gas LiCl/Cl 2 Interconversion by Hydroxyl-Functionalized MOFs for Highly Reversible Lithium-Chlorine Batteries",
-   "journal": "Advanced Materials",
-   "authors": "Wenzhu Cao et al.",
-   "date": "2026-12-14",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76113",
-   "abstract": "ABSTRACT Rechargeable lithium-chlorine (Li-Cl 2 ) batteries offer exceptional energy density and wide-temperature adaptability. However, their practical application is severely hindered by sluggish solid-gas interconversion between LiCl and Cl 2 , which triggers severe side reactions and leads to active chlorine loss, escalating polarization, and eventual battery failure. Herein, a hydroxyl-functionalized metal-organic frameworks (Al-MIL-53-OH x ) cathode is introduced to promote efficient LiCl/Cl 2 interconversion. On the one hand, the Al-MIL-53-OH x directs uniform nucleation and growth of low-crystalline LiCl particles via lithium-bond interactions, accelerating electrochemical oxidation of LiCl to Cl 2 . On the other hand, the hydroxyl groups in Al-MIL-53-OH x provide chemisorption sites for Cl 2 , facilitating its reversible reconversion to LiCl during discharge. Thus, electrolyte oxidation side reactions and Cl 2 shuttle effect are effectively suppressed, and efficient LiCl/Cl 2 interconversion is realized. The optimized Al-MIL-53-OH 25 cathode achieves an ultrahigh reversible capacity of 4500 mAh g -1 at a record-breaking 100% depth of charge (DOC), maintains an average Coulombic efficiency of 98% at 20000 mA g -1 , and operates stably for over 800 cycles at -20°C. This work overcomes the DOC barrier in Li-Cl 2 batteries and presents a viable strategy for highly reversible chlorine-based energy storage.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "5-mof"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76129",
-   "title": "Delineating the Two-Way Crossover Phenomenon in Sodium-Ion Full Cells With Hard Carbon Anode and NFM111 Cathode",
-   "journal": "Advanced Materials",
-   "authors": "Zehao Cui et al.",
-   "date": "2026-12-14",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76129",
-   "abstract": "ABSTRACT Crossover effect is a fundamental degradation mechanism in sodium (Na)-ion batteries. However, a quantitative, comprehensive understanding of how transition-metal (TM) ions and electrolyte decomposition species affect the interphase chemistry has not been established. Here, we employ a hard carbon | NaNi 1/3 Fe 1/3 Mn 1/3 O 2 full cell as a model system and prepare electrolytes contaminated with TM ions and electrode-derived decomposition products to investigate the two-way crossover effect. In contrast to Li-ion systems, Ni causes the largest capacity loss from HC, followed by Fe and Mn. A specially designed partially desodiated Na 3 V 2 (PO 4 ) 3 | HC configuration quantitatively reveals that Ni and Fe predominantly suppress the pore-filling capacity, while the insertion process remains largely unaffected. Gas evolution and interphase analyses unveil that reduced TM species catalyze electrolyte decomposition, promote CO 2 and H 2 evolution, and induce thicker and more chemically heterogeneous solid-electrolyte interphases, with Ni showing the strongest effect. Furthermore, electrochemical analysis, nuclear magnetic resonance spectroscopy, and interfacial characterization reveal that soluble anode-derived decomposition products can migrate to the cathode, aggravating nonuniform interfacial reactions, particle cracking, and active-material loss. These results demonstrate that both cathode-to-anode and anode-to-cathode crossover critically contribute to Na-ion full-cell degradation and provide a mechanistic framework for understanding and mitigating two-way crossover in Na-ion batteries.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76075",
-   "title": "Suppressing Gas Evolution Through Asymmetric Solvation and Compact Interphases for Stable Calcium Metal Batteries",
-   "journal": "Advanced Materials",
-   "authors": "Shu Yang et al.",
-   "date": "2026-12-14",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76075",
-   "abstract": "ABSTRACT Electrolyte design for calcium metal batteries emphasizes solid electrolyte interphase (SEI) composition, yet gas-generating reduction can compromise the structural continuity required for effective passivation. This work identifies a gas-associated failure pathway in Ca(TFSI) 2 /1,2-dimethoxyethane (DME), where CH 4 and C 2 H 4 evolution accompanies porous surface-layer formation and progressive polarization. Guided by a pathway-weighted reduction fragility descriptor, asymmetric 2-methoxyethylamine (M3) is selected to favor non-gaseous initial fragmentation and suppress subsequent gas formation. Solvent regulation improves interfacial continuity, while introducing PF 6 - into the TFSI - -containing coordination environment further compacts the interphase. The optimal 0.8 M Ca(TFSI) 2 + 0.2 M Ca(PF 6 ) 2 /M3 electrolyte forms a compact SEI with a representative thickness of 53.5 nm, compared with 284.1 nm for the single-salt M3 electrolyte, and reduces the apparent interfacial activation energy from 31.00 kJ mol -1 to 19.82 kJ mol -1 . Ca//Ca cells cycle for 300 h at 0.02 mA cm -2 and operate at currents up to 0.2 mA cm -2 . Rechargeable PTCDI//Ca full cells deliver an initial capacity of 143.7 mA h g -1 , while CF 0.81 //Ca primary cells deliver 335.4 mA h g -1 at 10 C and sustain operation from -30°C to 75°C. These results illustrate gas-forming reaction pathways and interphase continuity as previously overlooked electrolyte-design directions for stable Ca metal anodes.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76119",
-   "title": "Organic-Inorganic Interphase Architecture Enables Efficient Lithium-Mediated Nitrogen Reduction",
-   "journal": "Advanced Materials",
-   "authors": "Pengbo Liu et al.",
-   "date": "2026-12-14",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76119",
-   "abstract": "ABSTRACT Electrochemical ammonia synthesis from nitrogen under ambient conditions offers an appealing alternative to the traditional Haber-Bosch process. Among the various strategies, lithium-mediated nitrogen reduction (Li-NRR) coupled with hydrogen oxidation reaction (HOR) has emerged as a promising route for continuous-flow ammonia production. Although the solid electrolyte interphase (SEI) is known to govern Li-NRR performance, how organic and inorganic SEI domains jointly regulate the interfacial microenvironment remains poorly understood. Here, we systematically establish and investigate distinct organic-inorganic interphase architectures in a HOR-coupled continuous-flow Li-NRR system. We find that an organic-rich SEI, consisting of an organic-rich overlay with uniformly dispersed inorganic nanoparticles on the gas diffusion electrode, delivers markedly improved interfacial transport. In contrast, organic-medium and organic-poor SEIs create less favorable interfacial environments, resulting in intensified parasitic reactions, proton-shuttle depletion, and inferior performance. Under optimized conditions, the organic-rich interphase achieves an ammonia Faradaic efficiency of 81 ± 3% using a 25 cm 2 electrode at 1 bar, significantly outperforming inorganic-dominant counterparts. These findings identify organic-inorganic interphase architecture as a governing factor in Li-NRR and provide a design principle for efficient continuous-flow ammonia electrosynthesis.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76114",
-   "title": "Intermolecular Forces Drive Phase-Demixing: A Decoupling Electrolyte Suppressing Dynamic Polyhalide Shuttling and Static Bromide Oxidation for Wide-Temperature Four-Electron Zn//I 2 Batteries",
-   "journal": "Advanced Materials",
-   "authors": "Yangyang Liu et al.",
-   "date": "2026-12-14",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76114",
-   "abstract": "ABSTRACT While bromide promoted four-electron Zn//I 2 batteries (4eZIBs) suffer from well-known dynamic polyhalide shuttling, subtle static open-circuit degradation remains under recognized. We reveal spontaneous bromide to polybromide oxidation driven by synergistic cation-anion dual effects under open circuit conditions: chaotropic organic cations disrupt Br - inner solvation shells via contact ion pairs, and chaotropic anions break bulk water hydrogen bond networks, jointly lowering Br - oxidation barrier and inducing progressive Zn anode corrosion. To mitigate both dynamic shuttling and this static degradation, an intermolecular-force-triggered phase-demixed biphasic electrolyte (IFT-BPE) is designed. Different from conventional sulfate salting-out systems, it realizes spontaneous liquid-liquid demixing through the combined effects of specific VBIMBr-HFP intermolecular interactions and the hydrophobic CF 3 groups of HFP, and works compatibly with diverse chaotropic anion zinc salts with poor salting-out capability. This design spatially decouples halogen redox and Zn plating/stripping: the P phase confines halogen species and stabilizes I + ; the N phase tailors Zn 2+ solvation to build robust SEI against dendrites and side reactions. Enabled by this strategy, 4eZIBs achieve durable cycling over -30°C to 50°C, validated by a 6.3 mAh cm -2 high loading pouch cell. This work provides insights into bromine-related failure and wide temperature BPE design.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76122",
-   "title": "Quantitative Size Effect in Carbon Anodes for Alkali Metal-Ion Batteries",
-   "journal": "Advanced Materials",
-   "authors": "Yirong Wang et al.",
-   "date": "2026-12-15",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76122",
-   "abstract": "ABSTRACT A quantitative understanding of the size effect in carbon anodes is essential for advancing alkali metal-ion batteries (AMIBs). Here, we show that disordered carbon anodes can exhibit an LPP in PIBs via pore-filling above the plating potential. The size-dependent low-potential behaviors of hard carbon anodes are investigated using disordered and nanographitic carbon spheres (DCS and GCS) as model systems, primarily in potassium-ion batteries, with comparative insights from lithium and sodium systems. A nonlinear, parabolic correlation between particle size and low-potential plateau (LPP) capacity is revealed by both electrochemical data fitting and reaction depth modeling , with DCS showing higher size sensitivity than GCS. A quantitative reaction-depth model shows that nominal radial utilization drops sharply from 100% to 5.9% in DCS, but only from 100% to 33.0% in GCS as diameter increases across the submicrometer range. Mechanistic and comparative analyses across lithium-, sodium-, and potassium-ion batteries identify defect-induced ion trapping as the origin of this pronounced size dependence in disordered carbons. The pronounced size dependence further helps explain why LPP behavior in disordered carbons may have been overlooked in previous PIB studies. Our findings provide quantitative insights for understanding the size effect in carbon anodes for AMIBs.",
+   "url": "https://doi.org/10.1021/jacs.6c13022",
+   "abstract": "Abstract The inherent rigidity of oxide solid electrolytes (OSEs) leads to poor interfacial contact with other solid components, hindering the feasibility of OSE-based all-solid-state batteries (ASSBs). Here we address the rigidity limitation by engineering a Li3La(PO4)2 (LLPO) OSE with predominantly exposed Li-rich active surfaces. The (101̅) Li-rich surfaces promote interparticle fusion at contact regions through surface-energy-minimization, enabling easy compaction to achieve a high relative density of 91.1% under cold-compression. Meanwhile, fusion along the Li-rich grain boundaries generates Li dislocations, which lower the elastic modulus of the compacted pellets to 21 GPa, comparable to those of sulfide- and halide-based solid electrolytes. These (101̅) surfaces also decrease the interfacial impedance upon direct contact with multiple cathodes and promote uniform Li plating at the Li metal anode. The practical viability of LLPO is further validated by ASSBs with stable cycling at high areal capacities, including LiNi0.8Co0.1Mn0.1O2|LLPO|Li for 300 cycles at 3.1 mAh cm-2 and LiFePO4|LLPO|Li for 300 cycles at 2.5 mAh cm-2, together with a LiNi0.8Co0.1Mn0.1O2|LLPO|Si/C all-solid-state pouch cell that sustains stable cycling at 4.5 mAh cm-2 under a low stacking pressure of 1.7 MPa. This work provides new insights into addressing the intrinsic rigidity issue of OSEs.",
    "abstract_source": "crossref",
    "topics": [
     "1-metal-anode"
    ]
   },
   {
-   "doi": "10.1002/adma.76154",
-   "title": "Electronic Partitioning Stages Potassium Deposition Across Separator-Interleaved Carbon Domains",
-   "journal": "Advanced Materials",
-   "authors": "Yupei Han et al.",
-   "date": "2026-12-16",
+   "doi": "10.1021/jacs.6c20046",
+   "title": "Oxygen Stacking-Dependent Thermal Stability in High-Energy-Density Layered Cathodes",
+   "journal": "JACS",
+   "authors": "Qin Wang et al.",
+   "date": "2026-12-26",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76154",
-   "abstract": "ABSTRACT Three-dimensional (3D) carbon hosts can accommodate potassium (K) metal, but through-thickness electronic continuity, combined with depth-dependent ionic access, can bias deposition toward the separator-facing region and leave deeper pores underused. Here, we partition a carbon nanofiber (CNF) host into two compositionally matched domains using a porous polypropylene (PP) interlayer that permits K + transport while interrupting direct interdomain electronic contact at assembly. A separate outer PP layer maintains electronic isolation from the counter electrode. Operando optical microscopy and post-mortem imaging reveal detectable deposition-associated changes first in the current-collector-connected domain and later in the second domain after deposition advances to the internal PP, a sequence consistent with the establishment of interdomain electronic continuity during deposition. K||K symmetric cells using this architecture are cycled for 11,520 h at 0.1 mA cm -2 and 1.0 mAh cm -2 . K||K 2 Mn[Fe(CN) 6 ] cells with a cathode loading of 7.15 mg cm -2 retain 75% of their capacity after 1,800 cycles at 30 mA g -1 , with an average coulombic efficiency of 99.6%. These results identify separator-mediated electronic partitioning as a strategy for regulating the spatial and temporal progression of K-metal deposition within porous hosts without prescribed gradients in host properties.",
+   "url": "https://doi.org/10.1021/jacs.6c20046",
+   "abstract": "Abstract Different oxygen stacking sequences in layered LiCoO2 (LCO) influence its thermal reconstruction pathways, but their relationship to thermal runaway behavior remains unclear. Here, the temperature-dependent structural evolution of O3- and O2-type LCO, and their electrochemically derived phases, is investigated at different states of charge. Highly delithiated O2-LCO exhibits a higher oxygen-release onset temperature (260 °C) than O3-LCO (215 °C). This enhanced thermal stability is associated with differences in oxygen-layer rearrangement. Structures that do not adopt the ABCABC oxygen stacking of spinel require oxygen-layer gliding before Li-poor spinel phase reconstruction during heating. The O1 phase derived from O3-LCO undergoes an energetically favorable rearrangement toward O3-like ABCABC stacking before spinel formation. In contrast, highly delithiated O2-derived structures form a persistent disordered intermediate, delaying long-range spinel ordering. In fully charged lithium-metal pouch cells, O2-LCO exhibits a higher thermal runaway trigger temperature (173.2 °C) than O3-LCO (128.2 °C). Furthermore, highly delithiated O2-LCO cathodes retain favorable discharge performance after 2 weeks of storage at 55 °C, as evaluated in reassembled pouch cells. The γ-ray-irradiated Li||O2-LCO pouch cell delivers an energy density of 523.4 Wh kg-1 and retains 82.4% of its capacity after 100 cycles. These findings highlight oxygen stacking as an important structural factor influencing thermal reconstruction and oxygen-release behavior in LCO, offering insights into the design of safer layered oxide cathodes.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode"
+   ]
+  },
+  {
+   "doi": "10.1002/adma.76214",
+   "title": "Multipolar Functional Group Engineering Promotes Synergistic Ion Transport in Solid Polymer Electrolytes for High-Voltage Sodium Metal Batteries",
+   "journal": "Advanced Materials",
+   "authors": "Changxing Han et al.",
+   "date": "2026-12-20",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.76214",
+   "abstract": "ABSTRACT Polymer solid electrolytes are attractive for sodium metal batteries because of their inherent safety and processability. However, their practical application remains limited by insufficient sodium salt dissociation, sluggish Na + transport, and unstable electrode-electrolyte interfaces. Here, we report a multipolar functional-group engineering strategy for synergistic ion transport by blending poly(2-methoxyethyl 2-cyanoacrylate) (PMECA), poly(vinylidene fluoride-co-hexafluoropropylene) (PVDF-HFP), and sodium bis(fluorosulfonyl)imide (NaFSI). The cyano, ester, and ether groups with distinct polarities in PMECA promote sodium salt dissociation while facilitating Na + migration across different coordination environments. As a result, the PMECA-based blend solid polymer electrolyte (PMECA-SPE) delivers an ionic conductivity of 0.541 mS cm - 1 at 30°C and promotes the formation of inorganic-rich interphases, thereby enabling stable interfaces toward both sodium metal anodes and high-voltage cathodes. Consequently, the Na||Na symmetric cell sustains stable cycling for over 4000 h, while the Na 3 V 2 (PO 4 ) 3 (NVP)||Na cell retains 97% capacity after 1600 cycles at 2 C and maintains stable long-term operation over 5000 h. Even with the high-voltage Na 3 V 2 (PO 4 ) 2 F 3 (NVPF) cathode at 4.3 V, the PMECA-SPE maintains excellent cycling stability. This work provides an effective molecular design strategy for developing high-performance polymer solid electrolytes for sodium metal batteries.",
    "abstract_source": "crossref",
    "topics": [
     "1-metal-anode",
-    "4-current-collector"
+    "3-sei-interface"
    ]
   },
   {
-   "doi": "10.1002/adma.76150",
-   "title": "From Passive Frameworks to Interfacial Integration: An Amphiphilic Binder for High-Voltage LiCoO 2 Cathodes in Lithium-Ion Batteries",
+   "doi": "10.1002/adma.76200",
+   "title": "Dynamic Bond Chemistry Regulated Self-Healing Poly(thiourea) Electrolyte for Solid-State Lithium-Metal Batteries",
    "journal": "Advanced Materials",
-   "authors": "Shuxing Wu et al.",
-   "date": "2026-12-16",
+   "authors": "Kunchi Xie et al.",
+   "date": "2026-12-20",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76150",
-   "abstract": "ABSTRACT Surface discrepancies between LiCoO 2 (LCO) and Super P in an LCO electrode could cause insufficient adhesion with binders simultaneously, resulting in heterogeneous slurry dispersion, unstable electrode structures, increased contact resistance, and exacerbated polarization. Herein, an amphiphilic PPy binder is synthesized by grafting 1-pyrenemethylamine hydrochloride onto polyacrylic acid (PAA) for high-voltage LCO cathodes. The binder simultaneously integrates LCO particles and Super P through dual interfacial interactions, where PAA backbones interact with LCO through hydrogen-bonding interactions, while pyrene functional groups facilitate strong π - π stacking interactions with Super P. This interfacial integration chemistry enables uniform component distribution within the electrodes, accompanied by the formation of robust, dense, and thin CEI layers on the LCO surface, thereby suppressing side reactions, mitigating phase transitions and metal dissolution, and preventing particle cracking. Benefiting from this interfacial integration strategy, such a binder enables stable operation of LCO at an ultrahigh cutoff voltage of 4.6 V (225 mAh g - 1 at 4.6 V after 50 cycles). Meanwhile, the binder is applied in a graphite||PPy@LCO pouch cell with a capacity of 1.2 Ah, exhibiting 79.4% capacity retention over 1000 cycles. This work shifts binder design from passive frameworks to active interfacial integration, offering an effective fabrication strategy for advanced LCO electrodes.",
+   "url": "https://doi.org/10.1002/adma.76200",
+   "abstract": "ABSTRACT Solid-state lithium-metal batteries (SSLMBs) hold promise owing to the compatibility of solid-state polymer electrolytes (SHPE) with high-specific-capacity electrode materials. However, their practical deployment is hindered by interfacial damage and ion-transport failure caused by the periodic volume expansion of high-capacity electrodes during (de)lithiation. This study presents a self-healing poly(thiourea)-based SHPE constructed via dynamic bond chemistry regulation. Introducing dynamic covalent bonds (thiourea and disulfide) and non-covalent hydrogen bonds into the molecular backbone achieves efficient, room-temperature self-healing of multiple interfaces and electrolyte recycling. Crosslinking the linear version (L-SHPE) with a multi-amino crosslinker yields a three-dimensional (3D) crosslinked network (C-SHPE). This structure significantly enhances the mechanical stiffness (Young's modulus = 15 GPa). Moreover, the highly polar thiourea bonds enable the C-SHPE to achieve a high ionic conductivity of 0.58 mS cm -1 . Consequently, the Li||LiFePO 4 cell (LFP, 10 mg cm -2 ) maintained stable operation for over 1000 cycles. Benefiting from an oxidation onset potential of 4.85 V, Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811, 12 mg cm -2 ) cells cycled at 4.3 and 4.5 V retained 80.7% and 78.6% of their initial capacities after 400 and 300 cycles, respectively. Furthermore, the 1.5 Ah Li||NCM811 pouch cell retained 90.3% capacity after 80 cycles and successfully passed the nail penetration abuse test.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode"
+   ]
+  },
+  {
+   "doi": "10.1002/adma.76201",
+   "title": "A Polarity-Decoupled Janus Shield for Zn(101) Epitaxy in Ultradurable Zinc-Iodine Batteries",
+   "journal": "Advanced Materials",
+   "authors": "Taifeng Ding et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.76201",
+   "abstract": "ABSTRACT Aqueous zinc-iodine batteries suffer from dendritic Zn growth, hydrogen evolution, and polyiodide shuttling. Conventional Zn (002)-oriented deposition strategies become unstable at high areal capacities, causing irregular deposition, lattice distortion, degraded rate capability, and reduced Coulombic efficiency. Here, a Janus interfacial shield based on molecular polarity decoupling, constructed by anserine (Ans) identified through large language model (LLM)-guided screening, that provides bidirectional protection at the Zn/electrolyte interface. On its inner face, Ans selectively adsorbs on Zn (002) and Zn (100) planes, elevating their nucleation barriers, suppressing their growth and redirecting Zn 2+ flux toward compact Zn (101)-oriented epitaxial growth. On its outer face, the steric-electrostatic barrier repels active H 2 O to suppress the hydrogen evolution reaction (HER) and impedes polyiodide (I 3 - and I 5 - ) crossover. Consequently, Zn||Zn symmetric cells operate stably for 7190 h at 1 mA cm - 2 /1 mAh cm - 2 and 2,500 h at 5 mA cm - 2 /5 mAh cm - 2 . Zn||I 2 full cells sustain 10 000 cycles at 0.5 A g - 1 and deliver 55 000 cycles even at 5 A g - 1 with an ultralow capacity decay of 0.0000448% per cycle. This Janus molecular design integrates crystallographic regulation with bidirectional interfacial protection in high-rate and ultradurable zinc-iodine batteries.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode"
+   ]
+  },
+  {
+   "doi": "10.1002/adma.76216",
+   "title": "Interfacial Phase Reconstruction by Metal Sulfides Enables Accelerated Ion-Transfer Kinetics in Low-Temperature Solid-State Li Metal Batteries",
+   "journal": "Advanced Materials",
+   "authors": "Yuting Zheng et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.76216",
+   "abstract": "ABSTRACT Low-temperature solid-state lithium metal batteries (LT-SSLMBs) suffer from sluggish ion-transfer kinetics across incompatible electrolyte/electrode interphase and within the bulk electrolyte, leading to poor rate capability and performance. In this study, an interfacial phase reconstruction using metal disulfides is proposed to bridge rapid ion-transfer kinetics for ultralow-temperature solid-state electrolyte (SSE) down to -40°C. Specifically, the interfacial lithiated Li x WS 2 between Li metal and SSE stands out superior Li + transport feature from different kinds of metal disulfide catalysts, as confirmed by theoretical simulations and experimental measurements. This optimized SSE exhibits a high ionic conductivity of 1.48 × 10 -3 S cm -1 and a high Li + transference number up to 0.66 due to constrained anion mobility. At -20°C, symmetric cells operate stably over 400 h with a low overpotential of 45 mV at 0.2 mA cm -2 . Impressively, the Li/LiNi 0.8 Co 0.1 Mn 0.1 O 2 cells with this SSE retain 77% of their capacity from room temperature to -40°C, highlighting the potential of interface reconstruction for fast ion transfer in LT-SSLMBs.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1002/adma.76133",
+   "title": "A Wet-Adhesion and Ion-Exclusion Interphase for Durable Seawater Electrolysis",
+   "journal": "Advanced Materials",
+   "authors": "Bowei Zhou et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.76133",
+   "abstract": "ABSTRACT Water splitting using seawater and offshore wind power offers a promising pathway for sustainable hydrogen production. However, such electrolysis is constrained by the catastrophic failure of the buried catalyst-substrate interface, where gas evolution and corrosive ions induce severe delamination and corrosion. Here, we design a multifunctional polypyrrole-based interphase to mimicking marine wet-adhesion and mangrove ion-exclusion, leading to a durable conductive adhesive that anchors the catalyst while blocking chloride penetration via steric and electrostatic repulsion. Such engineered NiFe layered double hydroxide electrode sustains ampere-level current densities for over 500 h with negligible degradation. Operando analyses confirm enhanced mechanical integrity, corrosion resistance, and local catalytic activity. Because this stabilization mechanism is decoupled from specific catalytic chemistry, our approach offers a universal, generalizable interfacial engineering strategy for diverse electrocatalytic processes operating in harsh, corrosive environments.",
    "abstract_source": "crossref",
    "topics": [
     "3-sei-interface"
    ]
   },
   {
-   "doi": "10.1002/adma.76148",
-   "title": "Dynamic Design of Room-Temperature Sodium-Sulfur Batteries: Reversible State-Responsive Adaptation and Programmed In Situ Conditioning",
+   "doi": "10.1002/adma.76196",
+   "title": "Substituted Polyaniline Electrodes for Electrochemical CO 2 Capture in the Presence of Oxygen",
    "journal": "Advanced Materials",
-   "authors": "Guanzheng Wu et al.",
-   "date": "2026-12-17",
+   "authors": "Yiwei Zheng et al.",
+   "date": "2026-12-23",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76148",
-   "abstract": "ABSTRACT Room-temperature sodium-sulfur (RT Na-S) batteries combine a theoretical energy density of 1274 Wh kg -1 on an Na 2 S basis with earth-abundant raw materials. During discharge, dissolved polysulfides shuttle to the anode, and Na 2 S deposits cover reaction sites and restrict ion transport, whereas recharge requires deposit oxidation and site recovery. Static designs address these successive demands through material and pathway selection, while dynamic designs deliberately change component function during operation. Across 85 Na-S systems, this review distinguishes reversible state-responsive adaptation (Class I) and programmed in situ conditioning (Class II) from static design. Class I components reversibly adjust electronic structure, coordination, binding interactions, or host sodiation in response to cell state. Class II designs establish persistent catalytic structures, refined hosts, or protective interphases through designed transformations. Effective reversible adaptation aligns its response window with the limiting conversion step and restores accessible reaction sites during recharge. Programmed conditioning balances its initial sodium and electrolyte consumption against sustained catalytic activity or interfacial protection. Electrolyte solvation connects both classes by controlling sulfur supply to responsive sites and competing reactions at their interfaces. These comparisons establish reversible sulfur utilization and low cumulative inventory loss as coupled design objectives for high-loading cells with lean electrolyte and limited sodium.",
+   "url": "https://doi.org/10.1002/adma.76196",
+   "abstract": "ABSTRACT Solubility and oxygen sensitivity limit the use of dissolved redox-active sorbents for electrochemical CO 2 capture. We compared polyaniline (PANI) with four derivatives bearing electron-donating (OCH 3 , CH 3 ) or electron-withdrawing (Cl, Br) groups in a membrane-electrode assembly. Half-wave potentials ranged from 0.37 V (PANI-OCH 3 ) to 0.79 V (PANI-Br) versus RHE in 0.5 M H 2 SO 4 . At 50 mA/cm 2 in simulated flue gas (4% CO 2 , 5% O 2 ), PANI-Br captured 33% of the CO 2 fed during the capture step at 3.6 GJ/ton (91% peak removal; 15% over the full capture-release cycle). Lowering the gas flow increased capture efficiency to 55% at 4.8 GJ/ton and 92% at 5.9 GJ/ton. At 7.5 sccm, the cell retained 94% of its initial capture capacity over 510 h while energy cost rose from 2.3 to 5.8 GJ/ton (average 4.6 GJ/ton). Adding 5% O 2 lowered the release-to-capture ratio by 50%-60% for the OCH 3 and CH 3 derivatives and unsubstituted PANI, and by 10% for the Cl derivative. PANI-Br retained its oxygen-free ratio within measurement uncertainty. Rotating ring-disk electrode measurements detected oxygen reduction for PANI-Br, PANI-H, PANI-OCH 3 , and Vulcan carbon. PANI-Br had the highest Coulombic efficiency in oxygen-free gas. The origin of its oxygen tolerance remains unresolved.",
    "abstract_source": "crossref",
    "topics": [
+    "1-metal-anode"
+   ]
+  },
+  {
+   "doi": "10.1002/adma.76250",
+   "title": "Halogen-Functionalized COF-Based Gel Polymer Electrolytes for Quasi-Solid-State Lithium Metal Batteries",
+   "journal": "Advanced Materials",
+   "authors": "Conghui Zhang et al.",
+   "date": "2026-12-23",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.76250",
+   "abstract": "ABSTRACT Covalent organic framework (COF)-based gel polymer electrolytes (GPEs) exhibit significant advantages in enhancing the safety of quasi-solid-state lithium metal batteries (QSSLMBs) paired with high-voltage cathodes, such as LiNi 0.90 Co 0.05 Mn 0.05 O 2 (NCM90). Nevertheless, the transition metal ions (Ni 2+ ) leached from NCM90 cathodes can induce the decomposition of residual solvents to form thick and organic-rich electrode-electrolyte interphases (EEIs), thus deteriorating the electrochemical performance of Li||NCM90 cells. Herein, fluorine-functionalized COF (PyCOF-F)-based GPEs are synthesized to regulate interfacial stability and promote Li + transport. The fluorine groups can effectively immobilize Ni 2+ via strong interactions and suppress the decomposition of residual solvents to form thin and dense EEIs. Furthermore, the fluorine groups exhibit favorable affinity toward Li + , which facilitates the construction of rapid Li + transport channels, resulting in an excellent Li + transference number (0.82) and a high ionic conductivity (9.5 × 10 -4 S cm -1 ). Therefore, an ultralong cycling lifetime (3000 h) is achieved in Li|PyCOF-F|Li cells, and the high-voltage Li|PyCOF-F|NCM90 cells exhibit an impressive capacity retention (86%) after 200 cycles at 4.6 V. Importantly, Li|PyCOF-F|NCM90 cells can still cycle stably for 200 cycles even at a relatively low temperature of -10°C. This work presents a novel strategy for enhancing interfacial stability and Li + transport kinetics in QSSLMBs.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
+    "3-sei-interface"
+   ],
+   "cof_pba_flag": true
+  },
+  {
+   "doi": "10.1002/adma.76273",
+   "title": "Redox-Activating Hydrogel for Four-Electron Zinc-Iodine Batteries",
+   "journal": "Advanced Materials",
+   "authors": "Zhehan Yi et al.",
+   "date": "2026-12-24",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.76273",
+   "abstract": "ABSTRACT Four-electron iodine reaction promises high capacity but faces an activity-cum-stability dilemma in liquid aqueous electrolytes. The high-valence iodine species are unstable and they aggravate instability at both the iodine cathode and zinc anode. To address these issues, our rationale is to design a hydrogel electrolyte that can simultaneously activate four-electron iodine reaction and mitigate side reactions. An imide-functionalized polyacrylamide (PIM) hydrogel electrolyte is constructed through post-polymerization amide-to-imide conversion, in which the covalently generated imide moieties enable and stabilize reversible I - /I 0 /I + chemistry. The imide moieties form interchain bridges reinforce the network, and coincidentally also regulate the polymer-water hydrogen bonds and Zn 2+ solvation structure. This concerted regulation reduces water reactivity and suppresses various detrimental reactions including high-valence iodine hydrolysis, self-discharge, and Zn dendrites. The PIM hydrogel electrolyte renders reversible Zn plating/stripping for 7500 h and four-electron pouch cell (ZnI 2 mass loading of 25 mg cm -2 ) with 300 h cycling at a small currrent of 0.1 A g -1 .",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode"
+   ]
+  },
+  {
+   "doi": "10.1002/adma.202508165",
+   "title": "Renaissance of Metal Hydrides in Lithium Batteries: Perspectives, Challenges, and Opportunities",
+   "journal": "Advanced Materials",
+   "authors": "Shuyang Li et al.",
+   "date": "2026-12-25",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/adma.202508165",
+   "abstract": "ABSTRACT The hydrogen element is ubiquitous in lithium batteries, most commonly appearing as a proton or as hydrogen gas, a harmful by-product generated during charge-discharge cycles. Another form of hydrogen, H - , typically exists in metal hydrides. The potential applications of metal hydrides in lithium batteries are far greater than could have been previously envisaged, yet this fact has been overlooked for a long time. More recently, an all-solid-state battery system provides a renaissance to hydrides for the simple process and excellent compatibility between hydride electrolyte and Li metal. Meanwhile, the potential of hydrides in prelithiation and solid electrolyte interphases (SEI) has been continuously revealed, showing the versatility of hydrides in battery chemistry. Herein, we provide a systematic overview of hydrides in electrolyte, SEI, prelithiation, and anode, with a special focus on what researchers have done, are doing, and could do to ensure the bright future of hydride-based batteries.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
     "3-sei-interface"
    ]
   },
   {
-   "doi": "10.1002/adma.76175",
-   "title": "A Review of Materials, Architectures, and Failure Mechanisms on Dynamic Stability of Conductive Networks in Silicon Anodes",
-   "journal": "Advanced Materials",
-   "authors": "Zijie He et al.",
-   "date": "2026-12-17",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76175",
-   "abstract": "ABSTRACT Silicon (Si) is a promising anode material for high-energy-density lithium-ion batteries, but its practical application is limited by low electronic conductivity, large volume changes, and repeated solid electrolyte interphase (SEI) disruption. These processes damage Si-conductor interfaces and electrode-scale electronic pathways, undermining active-material utilization and cycling stability. Maintaining dynamic electronic connectivity during repeated cycling is therefore essential. This review examines the failure mechanisms and electron-transport processes of conductive networks in Si-based anodes, covering interfacial electron transfer and bulk electronic conduction. It evaluates conductive components, including carbon materials, conductive polymers, metal nanomaterials, and MXenes, in terms of conductivity, interfacial interactions, mechanical adaptability, ion accessibility, and processability. Conductive-network architectures are classified into encapsulation-based, percolation-based, and multifunctional integrated networks, with their mechanisms, advantages, and limitations critically compared. Finally, challenges in multiscale characterization, predictive design, practical electrode validation, and scalable manufacturing are discussed to guide the development of dynamically stable conductive networks for Si-based anodes.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/adma.76093",
-   "title": "A Task-Chained Framework for Artificial Intelligence-Driven Electrolyte Discovery",
-   "journal": "Advanced Materials",
-   "authors": "Di Liu et al.",
-   "date": "2026-12-17",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/adma.76093",
-   "abstract": "ABSTRACT Artificial intelligence (AI) is transforming electrolyte research, yet its impact on practical electrolyte discovery remains limited by the fragmented development of individual AI tasks. Electrolyte design is not a set of independent problems but a sequence of interconnected decisions spanning chemical representation, property prediction, candidate generation, screening, optimization, and experimental validation. This review presents a task-chained decision framework that reorganizes recent advances in AI-enabled electrolyte research by their roles within this discovery workflow. It examines how advances in chemical representation, predictive modeling, and generative design support downstream screening, multi-objective optimization, and automated experimentation, while highlighting key barriers: fragmented datasets, limited representation transferability, disconnected optimization workflows, and the gap between computational design and experimental execution. Finally, the discussion addresses how integrating these capabilities into adaptive, uncertainty-aware discovery systems can transform AI from isolated models into coherent decision frameworks. This review provides a conceptual foundation for more reliable, interpretable, and scalable electrolyte discovery.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/aenm.71952",
-   "title": "Reconstructing Phonon Transport in Battery Interiors: Thermally Conductive Separators, Electrodes, and Solid Electrolytes for Intrinsic Safety",
+   "doi": "10.1002/aenm.71998",
+   "title": "Interphase-Generating Separators Enable Interface-Controlled Sodium Metal Growth via Spontaneous Na 2 S/W Formation",
    "journal": "Advanced Energy Materials",
-   "authors": "Chao Ji et al.",
-   "date": "2026-12-15",
+   "authors": "Jinyeong Yu et al.",
+   "date": "2026-12-22",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71952",
-   "abstract": "ABSTRACT Low thermal conductivity of porous separators, thick electrodes, and amorphous polymer electrolytes forms the decisive bottleneck for internal heat dissipation in lithium-ion and lithium-metal batteries, driving local hotspots, accelerated aging, dendrite growth, and ultimately thermal runaway. Here we review materials-level strategies that reconstruct phonon transport pathways inside battery components, spanning ceramic and nitride filler coatings, two-dimensional hexagonal boron nitride networks, low-dimensional carbon additives, rigid polymer skeletons, and organic-inorganic composite solid electrolytes. We quantitatively compare representative achievements: AlN-coated and boehmite-coated separators that delay thermal-runaway onset, h-BN/aramid separators raising in-plane conductivity to 117.76 W·m -1 ·K -1 and the thermal-runaway onset of cycled pouch cells from 119.3°C to 196.7°C, magnetically aligned BN/carbon nanotubes (CNTs) epoxy networks, and BNNS-based composite electrolytes with homogeneous heat-ion transport (0.735 W·m -1 ·K -1 in-plane, 6.4 × 10 -4 S·cm -1 ). We further evaluate multiscale characterization (laser flash analysis (LFA), 3ω, time-domain thermoreflectance (TDTR)) and modeling approaches, and identify core trade-offs among thermal conductivity, ionic transport, mechanical integrity, and manufacturability. Finally, we outline unresolved challenges, percolation-ion transport conflicts, interfacial stress degradation, and scale-up barriers, and propose a design framework for the next generation of intrinsically safe, thermally conductive battery materials.",
+   "url": "https://doi.org/10.1002/aenm.71998",
+   "abstract": "ABSTRACT The practical use of sodium metal as an anode is limited by nonuniform Na-ion transport and unstable interfacial deposition, which promote dendrite formation and premature cell failure. In this study, an interphase-generating separator is developed to regulate Na deposition through spontaneous chemical conversion at the separator-metal interface. A WS 2 layer is blade cast onto a polypropylene separator and spontaneously converts upon contact with Na metal, forming a Na 2 S/W composite interlayer at the separator-anode interface. This interphase promotes favorable Na deposition behavior, as supported by theoretical calculations, indicating favorable Na-surface interactions, facile Na migration, and mechanically robust interfacial phases. Operando optical microscopy shows that the interphase transforms diffusion-limited dendritic growth into compact, spatially homogeneous Na deposition. The resulting interfacial transport reduces charge-transfer resistance and enables reversible Na plating/stripping in Na‖Na symmetric cells for over 1000 h at 2 mA cm -2 with an overpotential of ∼20 mV. These benefits extend to practical cells, improving rate capability and cycling stability in Na‖Na 3 V 2 (PO 4 ) 3 full cells and extending seawater battery lifetime from ∼180 h to ∼1000 h. Enabled by a simple, scalable blade-coating process, this separator-mediated interphase-generation strategy offers a practical route toward durable Na-based energy-storage systems.",
    "abstract_source": "crossref",
    "topics": [
-    "1-metal-anode"
+    "1-metal-anode",
+    "3-sei-interface"
    ]
   },
   {
-   "doi": "10.1002/aenm.71948",
-   "title": "Covalently Crosslinked MOF-Based Polymer Electrolytes via In Situ Polymerization for High-Performance Lithium Metal Batteries",
+   "doi": "10.1002/aenm.72010",
+   "title": "Dual-Interface Stabilization by Molecular-Clamp Crosslinker Empowering Poly-DOL Electrolyte for High-Voltage Quasi-Solid-State Lithium Metal Batteries",
    "journal": "Advanced Energy Materials",
-   "authors": "Yi Zhang et al.",
-   "date": "2026-12-15",
+   "authors": "Yipo Peng et al.",
+   "date": "2026-12-22",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71948",
-   "abstract": "ABSTRACT Integrating metal-organic frameworks (MOFs) into polymer electrolytes holds promise for solid-state lithium batteries, yet severe filler agglomeration and poor phase compatibility often influence performance. Herein, an interfacial engineering combining physical pre-anchoring with in situ covalent crosslinking is proposed to construct a highly homogeneous MOF-based composite polymer electrolyte. Concretely, MOFs are functionalized with vinyl groups to be molecular-level crosslinkers that undergo covalent copolymerization with fluorinated monomers, establishing an elegantly engineered 3D interpenetrating network. This unique architecture establishes an efficient ion-sieving environment through synergistic effects of homogeneous polymer-MOF interfaces and modulated Li + solvation sheaths, yielding a high ion conductivity (0.75 mS cm -1 ) and elevated Li + transference number (0.68). These merits enable Li||Li symmetric cells to cycle for nearly 4000 h. SPAN||Li and LMFP||Li cells delivered 1000 and 800 cycles, respectively, while being compatible with LMFP systems under high loading (21.9 mg cm -2 ) and polymer content (50 wt%). Impressively, the assembled LMFP||Li (1.2 Ah) pouch cells exhibited long cycling stability of 150 cycles with the energy density of 354.9 Wh kg -1 . Meanwhile, they delivered outstanding abuse tolerance against bending, cutting, and nail penetration. This work provides a novel strategy to improve the stability of functional MOF fillers in solid-state lithium batteries.",
+   "url": "https://doi.org/10.1002/aenm.72010",
+   "abstract": "ABSTRACT In situ polymerized poly(1,3-dioxolane) (PDOL)-based electrolytes have attracted considerable attention for quasi-solid-state lithium metal batteries due to their enhanced ionic conductivity and excellent interfacial contact. However, the practical application of this electrolyte is limited by interfacial reactivity, lithium dendrite growth, and stability. To address these issues, this work proposes a novel in situ polymerized ester-based crosslinked polyether electrolyte (DGEDC-PDOL). The addition of cross-linking agent makes the linear chain-like PDOL into a 3D network electrolyte, and its unique clamp-like ester functional group modulates the local ionic coordination and association environment, favoring a higher Li + transference number and more uniform lithium deposition to form a stable SEI. At the same time, DGEDC-PDOL also shows excellent performance at high voltage, achieving compatibility with a variety of high-voltage cathode materials. This dual-interface regulation strategy enables long-term stable Li + plating/stripping for over 2000 h, and the Li||LiNi 0.8 Co 0.1 Mn 0.1 O 2 (NCM811) cell utilizing DGEDC-PDOL achieves 92% capacity retention after 300 cycles at 0.5 C and 81% after 600 cycles at 1 C at cut-off voltage of 4.5 V. Stable cycling with LCO at elevated voltages is also demonstrated. This work provides a new strategy for designing electrolytes that can operate stably at high voltages over long-term cycling.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1002/aenm.72003",
+   "title": "Calling for a Paradigm Shift in Electrolyte Developments for Metal Anode Batteries",
+   "journal": "Advanced Energy Materials",
+   "authors": "Jian Pan et al.",
+   "date": "2026-12-22",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/aenm.72003",
+   "abstract": "ABSTRACT Metal anodes offer a route to higher battery energy densities, yet their practical realization remains constrained by poor durability and premature failure. A central challenge lies in the electrolyte, whose intrinsic properties and dynamic interactions with the metal impact reversibility and stability. Here, we argue that transformative progress requires a reappraisal of conventional electrolyte design principles. Viewing Li and Mg electrolyte-metal interactions through a dynamic framework reveals features obscured by static descriptions, including the possibility that interphases may exist not only as solids, but also as liquid-like and gaseous states with distinct consequences for performance and failure. Taking this angle also exposes overlooked limitations, including non-intuitive phenomena such as Salt-SEI incompatibility, a concept we introduce, while highlighting opportunities for interfacial control. We further argue that the metrics most commonly used to benchmark electrolyte performance, particularly coulombic efficiency and critical current density, do not capture the complexities of electrolyte-metal compatibility. We therefore propose multidimensional representations of these metrics that explicitly incorporate factors shaping their values and links to failure, which cannot be resolved through simple standardization alone. Such descriptors can enable more meaningful comparison across electrolyte systems and are valuable for artificial intelligence and machine learning models.",
+   "abstract_source": "crossref",
+   "topics": [
+    "1-metal-anode",
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1002/aenm.71985",
+   "title": "From Composition to Structure: Advanced Characterizations Promoting the Understanding of Solid Electrolyte Interphase in Liquid-Electrolyte Lithium Batteries",
+   "journal": "Advanced Energy Materials",
+   "authors": "Juxin Yue et al.",
+   "date": "2026-12-23",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/aenm.71985",
+   "abstract": "ABSTRACT Lithium batteries are indispensable for advanced energy storage, and their electrochemical performance is primarily determined by the composition and structure of the solid electrolyte interphase (SEI). Conventional characterization techniques fail to precisely analyze the composition and structure of SEI due to insufficient resolution, sample artifacts, and the dynamic evolution of SEI, restricting the in-depth understanding of SEI mechanisms and the development of regulation strategies. The rapid advancement of cutting-edge techniques including cryogenic electron microscopy (Cryo-EM), nanoscale infrared spectroscopy (Nano-IR), solid-state nuclear magnetic resonance (ssNMR), and in situ/operando characterization has renovated the traditional understanding of SEI. Novel SEI components such as LiH and LiH x F y have been identified, and diversified ordered layered SEI structures beyond conventional mosaic models have been validated. This review summarizes state-of-the-art advances in SEI compositional and structural recognition driven by cutting-edge characterizations, analyzes the limitations of current techniques, and prospects future optimization directions. The establishment of standardized sample preparation protocols, optimized characterization methods, and artificial intelligence-assisted data analysis can help construct precise structure-performance relationships, thereby promoting the technological upgrading of high-performance lithium batteries.",
+   "abstract_source": "crossref",
+   "topics": [
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1002/aenm.71918",
+   "title": "Direct Experimental Evidence for Ion Desolvation Upon Charging Sub-Nanometer Pores",
+   "journal": "Advanced Energy Materials",
+   "authors": "Max V. Rauscher et al.",
+   "date": "2026-12-24",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/aenm.71918",
+   "abstract": "ABSTRACT Electric double-layer formation in nanoporous carbon electrodes depends on pore-size-dependent ion adsorption at the polarized electrode-electrolyte interface. Understanding the dynamics and concentration changes of adsorbed ions in macro-, meso-, and micropores is highly desired because these pore classes play distinct roles in supercapacitor- and capacitive deionization applications. In ultramicropores (≲0.7 nm), ion desolvation is expected to be important, but direct experimental evidence remains difficult to obtain. Here, a hierarchical carbon model system with ordered mesopores and disordered macro- and micropores is introduced to resolve pore-size-specific ion adsorption. Operando small-angle X-ray scattering (SAXS) is employed to obtain polarization-induced pore-size-dependent electron density changes. For aqueous CsCl electrolyte and three different electrodes, these changes are found to correlate strongly with ultramicropore fraction rather than with total micropore volume, while meso- and macropores contribute only weakly to charge storage. Correlating micropore electron densities from SAXS with electrode-averaged ion concentration changes from simultaneously measured X-ray transmission provides direct access to ion desolvation. Substantial ion desolvation is found in ultramicropore-rich materials, whereas fully solvated ion adsorption occurs in electrodes with low ultramicropore fraction. The results provide pore-size-resolved design rules for improved energy storage and capacitive desalination devices.",
+   "abstract_source": "crossref",
+   "topics": [
+    "3-sei-interface"
+   ]
+  },
+  {
+   "doi": "10.1002/aenm.72004",
+   "title": "In Situ Generated Li 3 N Interlayer in Lithiophilic Porous Carbon Nanofiber Host Enables Ultra-Stable Lithium Metal Anodes",
+   "journal": "Advanced Energy Materials",
+   "authors": "Kaige Zhu et al.",
+   "date": "2026-12-24",
+   "date_kind": "published-online (Crossref)",
+   "url": "https://doi.org/10.1002/aenm.72004",
+   "abstract": "ABSTRACT Lithium metal anodes suffer from dendrite propagation, severe volume fluctuation, and an unstable solid-electrolyte interphase (SEI), restricting the deployment of high-energy-density lithium metal batteries. Herein, a free-standing nitrogen-doped phenolic carbon nanofiber framework with interconnected mesopores is fabricated via electrospinning and PMMA-templated carbonization. Endowed with intrinsic lithiophilicity, the host ensures rapid molten lithium infiltration through capillary action, where pyridinic and pyrrolic N react with lithium to in situ form Li 3 N interlayers. Combined COMSOL simulations and DFT calculations elucidate a cascading synergistic mechanism: the mesoporous skeleton serves as the primary structural backbone, homogenizing Li + flux, lowering local current density, buffering volume change, and exposing accessible N sites for uniform Li 3 N formation, while the in situ formed Li 3 N layer enables fast Li + transport and features insulating character to stabilize the SEI. Owing to this cascading synergy, the resulting composite anode delivers significantly reduced nucleation overpotential, with symmetric cells cycling over 2800 h at 1 mA cm -2 with 1 mAh cm -2 , and 1600 h at 5 mA cm -2 . LiFePO 4 full cells exhibit superior rate capability and maintain stable cycling for 1600 cycles at 2C. This work presents a scalable route for lithiophilic carbon hosts and a fresh interfacial design concept for durable Li metal batteries.",
    "abstract_source": "crossref",
    "topics": [
     "1-metal-anode",
     "3-sei-interface",
-    "5-mof"
+    "4-current-collector"
    ]
   },
   {
-   "doi": "10.1002/aenm.71954",
-   "title": "Synergistic Anode Stabilization and Polysulfides Conversion Acceleration via Dual-Functional Organic Mediator Enabling Dendrite-Free and Durable Sodium-Sulfur Batteries",
+   "doi": "10.1002/aenm.71893",
+   "title": "Limitations of Impedance Spectroscopy in Detecting Interfacial Contact Quality - Insights from Metal Anode Dissolution in Solid-State Batteries",
    "journal": "Advanced Energy Materials",
-   "authors": "Yueyue Kong et al.",
-   "date": "2026-12-15",
+   "authors": "Sascha Kremer et al.",
+   "date": "2026-12-24",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71954",
-   "abstract": "ABSTRACT Room-temperature sodium-sulfur (RT Na-S) batteries are considered as promising candidates for electrochemical energy storage technology due to their high theoretical energy density and low costs. However, uncontrollable sodium-dendrite growth, sluggish sodium polysulfides (NaPSs) redox kinetics, and “shuttle effect” limit their practical application. Herein, a novel acetylthiocholine iodide (ATCI) is proposed as a versatile electrolyte additive to simultaneously solve slow NaPSs conversion reaction and dendrite formation of RT Na-S batteries. The ATC + cation segment can modulate Na + solvation configuration and participate in constructing an F-rich electrode-electrolyte interface. The I - /I 3 - redox modulator effectively facilitates NaPSs conversion kinetics and inhibits shuttle effect. A series of electrochemical experiments, theoretical simulations, and in situ characterizations are executed to unveil the dual-effect electrochemical mechanism of ATCI additive. Consequently, the batteries with ATCI additive achieve improved performance with 402 mAh g -1 at 1 C after 500 cycles and ∼0.086% ultralow capacity decay rate per cycle. This work provides an available strategy for the rational electrolyte additive design toward kinetics-promoted and dendrite-free metal-sulfur batteries.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/aenm.71968",
-   "title": "Decoupling Charge and Discharge Fading for Optimized Battery Design",
-   "journal": "Advanced Energy Materials",
-   "authors": "Sangbin Park et al.",
-   "date": "2026-12-15",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71968",
-   "abstract": "ABSTRACT Battery capacity inevitably fades over time, yet conventional single-metric evaluations such as capacity retention (CR) and Coulombic efficiency (CE) do not resolve when capacity loss occurs within the cycle, obscuring mechanistic attribution. Here we argue that diagnosing when fading arises is as important as quantifying how much has faded, and we propose a new diagnostic framework that decouples capacity fading into charge, discharge, and mixed fading. To identify fading modes accurately in lithium-ion batteries, we track the lithium content in electrodes and, by quantifying the Li stoichiometry at the end of charge and discharge, distinguish charge and discharge fading. Case studies spanning long-term cycling and high-temperature storage/cycling illustrate distinct fading modes and their associated degradation mechanisms. Schematic scenarios further show how different electrode degradation pathways can yield identical CR. Beyond improving the interpretation of CR and CE, this diagnostic framework narrows down the degradation mechanisms to be mitigated, can help assess whether a given strategy acts on the targeted half-cycle, and has the potential to be extended to all-solid-state and Na-ion batteries.",
+   "url": "https://doi.org/10.1002/aenm.71893",
+   "abstract": "ABSTRACT Reliable assessment of buried solid-solid interfaces is essential for understanding and improving electrochemical devices including solid-state batteries. Electrical measurements such as impedance spectroscopy provide an attractive (operando) diagnostic but probe interfacial morphology only indirectly through its influence on charge transport. Consequently, the extent to which interfacial contact can be inferred from the electrical response remains unclear. Here, we use 3D electric network simulations to study how interfacial morphology governs the impedance detectability of non-ideal contacts at constriction-dominated interfaces. The resulting general principles are discussed using metal anode dissolution as a representative case. We show that no universal detection threshold exists. Instead, detectability depends on the remaining contact area, the lateral distribution of contact and non-contact regions, and the sample thickness. In limiting cases with small, finely distributed pores, contact losses exceeding 90% may remain largely undetectable, whereas localized contact loss produces pronounced impedance features at substantially higher remaining contact areas. These findings reveal a morphology-induced diagnostic blind spot in impedance-based interface analysis and demonstrate that the absence of a measurable interface signal does not necessarily imply intimate or stable interfacial contact. This diagnostic blind spot therefore challenges the reliability of conclusions and material parameters derived from electrical measurements without independent knowledge of the underlying interface morphology.",
    "abstract_source": "crossref",
    "topics": [
     "1-metal-anode"
    ]
   },
   {
-   "doi": "10.1002/aenm.71996",
-   "title": "Non-planar Ionic Additives for Regulating Anode Interfacial Chemistry toward Stable Lithium Metal Batteries",
-   "journal": "Advanced Energy Materials",
-   "authors": "Dong Yan et al.",
-   "date": "2026-12-17",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71996",
-   "abstract": "ABSTRACT The interfacial instability between carbonate electrolytes and the Li metal anode remains a critical challenge for practical lithium metal batteries (LMBs). This work establishes a general molecular design strategy that leverages 3D non-planar ionic additives to regulate anode interfacial chemistry. Multi-scale simulations and electrochemical characterizations jointly demonstrate that such additives operate via a dual mechanism, wherein sterically hindered cations preferentially accumulate in the outer Helmholtz layer to regulate Li + flux, while small-sized anions penetrate the inner Helmholtz layer to construct an inorganic-rich solid electrolyte interphase. As a representative example, we develop (fluoromethyl)triphenylphosphonium tetrafluoroborate (FPB), featuring a 3D non-planar cation (FP + ) paired with a small-sized anion (BF 4 - ), which enables spatial division of labor at the anode interface. Consequently, the FPB-regulated electrolyte enables the Li||Li symmetric cell to cycle for over 1500 h. The Li||NCM811 full cell delivers stable cycling over 400 cycles at 1C (RT) and maintains stable operation for 150 cycles under harsh conditions (cathode loading≈13 mg cm -2 , 45 °C). This work not only validates the effectiveness of non-planar ionic additives in modulating interfacial chemistry, but also establishes a feasible molecular design strategy for next-generation high-performance LMBs.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/aenm.71966",
-   "title": "High-Entropy Porous Liquid Electrolytes for Metal-Gas Batteries: Coupling Permanent Porosity with Entropy-Engineered Solvation",
-   "journal": "Advanced Energy Materials",
-   "authors": "Mehran Arzani",
-   "date": "2026-12-18",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71966",
-   "abstract": "ABSTRACT Metal-gas batteries (MGBs) require electrolytes that support gas and ion transport, regulate reactive intermediates, and stabilize electrode interfaces. However, insufficient gas delivery promotes concentration polarization and cathode passivation (particularly at high current densities), while strong ion coordination and concentrated salts can hinder desolvation, increase viscosity, and suppress transport. This Perspective introduces high-entropy porous liquid electrolytes (HE-PLEs) as a potential strategy. Permanently accessible cavities may reversibly partition O 2 or CO 2 and buffer gas availability, while compositionally diverse liquid phases may tune ion association, cation transference, phase stability, and interphase chemistry. Feasibility depends on non-ideal mixing, component activities, gas fugacity, solvation and desolvation free energies, and competitive cavity occupancy. Configurational entropy alone cannot establish performance; thermodynamic predictions must be integrated with gas diffusivity, conductivity, transference number, and viscosity. Potential failure modes include cavity blockage by solvents or ions, irreversible species trapping, transport penalties, phase separation, and decomposition pathways. This Perspective proposes matched comparisons of baseline, porous-liquid-only, high-entropy-electrolyte-only, and combined formulations under identical conditions. Such comparisons should quantify gas uptake and exchange, reaction selectivity, polarization, cycling stability, and reproducibility across operating conditions. This framework provides a foundation for developing MGB electrolytes that combine permanent porosity with diverse solvation environments to address these challenges.",
-   "abstract_source": "crossref",
-   "topics": [
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1002/aenm.71825",
-   "title": "Spatial Exclusion Enables 4.8 V High-Voltage Fast-Charging Li-Rich Manganese Oxide Batteries",
-   "journal": "Advanced Energy Materials",
-   "authors": "Xuedi Yuan et al.",
-   "date": "2026-12-18",
-   "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1002/aenm.71825",
-   "abstract": "ABSTRACT Realizing high-energy lithium metal batteries (LMBs) is severely hindered by the simultaneous challenges of high-voltage interfacial stability and fast-charging transport kinetics. Herein, a spatial exclusion strategy is proposed to break this bottleneck by employing sterically hindered, non-solvating fluorinated ethers to compress the Li + solvation structure. 1,1,2,2-tetrafluoroethyl-2,2,3,3-tetrafluoropropyl ether (TTE) is introduced to substitute ethylene carbonate (EC) in a lithium difluoro(oxalato)borate (LiDFOB)-containing electrolyte. The strategy constructs a compressed solvation configuration, accompanied by a nearly 26% reduction in the radius of gyration of mesoscale ionic aggregates revealed by SAXS, thereby supporting effective Li + transport under high-rate conditions. Crucially, this compressed configuration induces an interfacial solvation reconfiguration at the electrode surface, establishing an anion-enriched interface that promotes interfacial kinetics. Cryo-HRTEM and theoretical calculations elucidate that this anion-enriched interface alters LiDFOB decomposition pathways to form LiF-rich and B-containing inorganic interphases, which suppress parasitic reactions and dendrite growth. Consequently, the optimized electrolyte enables wide-temperature operation (-20 to 70°C), fast charging (5 C), and high-voltage cycling (4.8 V). Our study presents a spatial exclusion strategy for regulating solvation structures and interphase chemistry, offering a facile route to overcoming the trade-off between high-voltage and fast-charging dilemmas in high-energy LMBs.",
-   "abstract_source": "crossref",
-   "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
-   ]
-  },
-  {
-   "doi": "10.1021/acsenergylett.6c03166",
-   "title": "Reorganizing Interfacial Solvation with an Anion-Tugging Electrolyte for Potassium Metal Batteries",
+   "doi": "10.1021/acsenergylett.6c01820",
+   "title": "Using Lithium-Silver Alloys to Suppress Contact Loss at the Lithium Metal-Solid Electrolyte Interface in Solid State Batteries",
    "journal": "ACS Energy Letters",
-   "authors": "Wenjie Tang et al.",
-   "date": "2026-12-14",
+   "authors": "Shomaz Ul Haq et al.",
+   "date": "2026-12-21",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/acsenergylett.6c03166",
-   "abstract": "Abstract Potassium metal batteries (PMBs) are promising for low-cost, grid-scale energy storage but face safety hazards and severe interfacial instability at high voltage. Here, a fire-resistant anion-tugging electrolyte was developed, in which the anion not only raises the highest occupied molecular orbital energy level of a specific solvation cluster but also facilitates interfacial solvation enrichment by forming a negatively charged cluster. These dual effects reconstruct a phosphate-rich and resilient cathode/electrolyte interphase (CEI) with robust chemical and mechanical stability, suppressing side reactions. The K0.4Li0.1Fe0.1Mn0.8O2||K cell delivers 110.91 mA h g-1 at 0.5 C under 1.5-4.0 V and sustains 76.80 mA h g-1 after 400 cycles at 1 C, equating to a high retention rate of 72.64%. In contrast to conventional approaches that utilize anion-derived inorganic-rich interphases to passivate the cathode, this work demonstrates that solvents can also be utilized to form a robust CEI, which offers a promising electrolyte design pathway for safe and high-voltage PMBs.",
+   "url": "https://doi.org/10.1021/acsenergylett.6c01820",
+   "abstract": "Abstract Lithium (Li) metal is promising as an anode to increase the energy density of all solid-state batteries. However, during cycling, Li anodes lose contact with the solid electrolyte (SE), forming electrochemically inactive voids and accelerating dendritic shorts. This work systematically investigates the role of Ag additions to lithium anodes on void suppression with Li6.6La3Zr1.6Ta0.4O12 SE at room temperature (20 °C) and <0.1 MPa of stack pressure. Unidirectional Li stripping shows that runaway void formation occurs at 0.5 mA/cm2 in Li symmetric cells but is suppressed until 0.8 mA/cm2 and 1.2 mA/cm2 for Li20Ag and Li10Ag asymmetric cells, respectively. Cross-sectional cryogenic plasma focused ion beam/scanning electron microscopy (cryo-PFIB/SEM) along with 7Li pulsed field gradient nuclear magnetic resonance spectroscopy reveals that higher Li diffusion coefficients in LixAg alloys and the presence of a Ag-rich phase at the interface enable LixAg alloys to mitigate interfacial contact loss at SE|Li interfaces.",
    "abstract_source": "crossref",
    "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
+    "1-metal-anode"
    ]
   },
   {
-   "doi": "10.1021/acsenergylett.6c02501",
-   "title": "Anion-Immobilized Functional Dielectric Framework as a Li+ Coordination-Structure Converter for Stable Solid-State Lithium Metal Batteries",
+   "doi": "10.1021/acsenergylett.6c02977",
+   "title": "What Anode Potential Does Not Tell Us: Operando Three-Electrode 7Li NMR Reveals Lithium Plating in Batteries",
    "journal": "ACS Energy Letters",
-   "authors": "Mowei Weng et al.",
-   "date": "2026-12-15",
+   "authors": "Zoya Sadighi et al.",
+   "date": "2026-12-21",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/acsenergylett.6c02501",
-   "abstract": "Abstract Solid-state lithium metal batteries suffer from uncontrollable lithium dendrites driven by anion migration-induced space-charge layers and unstable solid electrolyte interphases (SEIs). Conventional anion immobilization strategies suppress dendrites but sacrifice ionic conductivity and hinder anion aggregate (AGG) formation crucial for SEI stability. Here, we construct a functional dielectric framework (FDF) by embedding amino-rich linear polyethyleneimine into a high-dielectric poly (vinylidene fluoride-co-trifluoroethylene) matrix via electrospinning. With rich -NH2 groups, the FDF locally anchors anions through electrostatic interactions, increasing the Li+ transference number to 0.53 while suppressing intense space-charge fields and dendritic nucleation. Also, FDF acts as a Li+-coordination structural converter, weakening Li+-dimethylformamide coordination and enriching surrounding anions to promote AGGs and stabilize the SEI. Consequently, the Li||Li cell achieves a lifespan exceeding 6900 h at 0.1 mA cm-2 and 25 °C. Li||LiNi0.8Co0.1Mn0.1O2 cell exhibits stable cycle performance at an areal loading of 5.69 mg cm-2, demonstrating the practical potential of this approach.",
+   "url": "https://doi.org/10.1021/acsenergylett.6c02977",
+   "abstract": "Abstract This work represents the first investigation that simultaneously uses both operando 7Li nuclear magnetic resonance (NMR) spectroscopy and a three-electrode (3E) electrochemical analysis in real time to observe anodes experiencing lithium plating during fast charge. NMR has the unparalleled ability to distinguish plated lithium metal, alloyed lithium-silicon, or intercalated lithium-graphite compounds. The newly designed 3E cartridge cell optimized for our parallel-plate resonator adds a new experimental dimension to operando NMR reported to date. Establishing correlation between lithium detected in various forms by NMR and anode potential is valuable to the development of battery management systems. The operando 7Li NMR results shown here validate the GM-patented 3E method and provide additional insight into the speciation of lithium after plating has occurred, allowing for a clear analysis of the fraction of lithium metal that is spontaneously re-dissolved and taken up by the anode (reversible lithium plating).",
    "abstract_source": "crossref",
    "topics": [
-    "1-metal-anode",
-    "3-sei-interface"
+    "1-metal-anode"
    ]
   },
   {
-   "doi": "10.1021/acsenergylett.6c02231",
-   "title": "Synergistic Design of High-Entropy Alloys and Biomass-Derived Solvent: Steric Stabilization of the Electrolyte in Lithium-Mediated Electrochemical Nitrogen Reduction",
+   "doi": "10.1021/acsenergylett.6c02516",
+   "title": "Advancing Room-Temperature Sodium Batteries with Layered Oxide Cathodes through Electrode/Electrolyte Interfacial Stabilization",
    "journal": "ACS Energy Letters",
-   "authors": "Luis Herrán et al.",
-   "date": "2026-12-15",
+   "authors": "Hamideh Darjazi et al.",
+   "date": "2026-12-22",
    "date_kind": "published-online (Crossref)",
-   "url": "https://doi.org/10.1021/acsenergylett.6c02231",
-   "abstract": "Abstract Lithium-mediated nitrogen reduction (Li-NRR) is a promising route to green ammonia, but its efficiency is limited by parasitic electrolyte degradation. Here, we combine a Cantor high-entropy alloy (HEA) cathode (CoCrFeMnNi) with the sterically hindered, biomass-derived solvent 2-methyltetrahydrofuran (MeTHF) to limit electrolyte degradation under ambient conditions. Differential electrochemical mass spectrometry (DEMS) of the feed gas and Ar controls excluded significant contributions from adventitious nitrogen sources. Raman spectra of the electrolyte after electrolysis showed poly-THF formation in THF, whereas MeTHF remained unchanged. XPS revealed similar inorganic SEI constituents (Li2CO3 and LiOH) in both solvents; however, on the alloy, MeTHF yields discrete, faceted deposits in which ex situ Raman resolves the same constituents as crystalline Li2CO3 and LiOH·H2O, instead of the fragmented, C-rich deposits formed in THF. This system achieves a faradaic efficiency (FE) of 55.9% at ambient pressure and a low current density (0.6 mA cm-2) and remains stable over 10 h, whereas on Cu, the same solvent gives only 10.5% FE. These findings establish synergistic electrocatalyst-solvent design, based on electrolyte stability and deposit morphology, as a strategic tool for sustainable nitrogen fixation.",
+   "url": "https://doi.org/10.1021/acsenergylett.6c02516",
+   "abstract": "Abstract Interfacial instability limits the room-temperature operation of polymer-based sodium batteries. Here, we report the first demonstration of a solvent-free, additive-engineered 3 wt % 3-sulfolene (HSPE-S) or divinyl sulfone (HSPE-D) into solvent-free hybrid solid polymer electrolytes (HSPEs) comprising poly(vinylidene fluoride-co-hexafluoropropylene), N-butyl-N-methylpyrrolidinium bis(fluorosulfonyl)imide, and sodium bis(trifluoromethanesulfonyl)imide. Both additives improve sodium plating/stripping stability relative to the additive-free electrolyte. HSPE-S exhibits an ionic conductivity of 0.46 mS cm-1 at 30 °C. When assembled in battery cells with Na5/6[Ni1/3Mn1/6Fe1/6Ti1/3]O2 layered oxide cathodes and tested at ambient temperature, HSPE-S delivers approximately 124 and 110 mAh g-1 at C/40 and C/5, respectively, with stable reversible cycling. Electrochemical impedance spectroscopy coupled with distribution of relaxation times analysis reveals lower interfacial resistance and faster charge-transfer kinetics for HSPE-S than for HSPE-D, with comparable bulk resistances. These findings identify sulfone additive selection as a strategy for stabilizing interfaces in polymer-based sodium batteries.",
    "abstract_source": "crossref",
    "topics": [
-    "3-sei-interface"
+    "1-metal-anode"
    ]
   }
  ]
